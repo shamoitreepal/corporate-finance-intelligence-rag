@@ -378,7 +378,141 @@ def replace_citations(answer, sources):
 # 8. GENERATE ANSWER
 # ==================================================
 
+def is_structured_only_request(question):
+    """
+    Detect explicit structured-data-only restrictions.
+    """
+
+    question_lower = question.lower()
+
+    patterns = [
+        r"structured financial data only",
+        r"structured data only",
+        r"financial dataset only",
+        r"csv data only",
+        r"using only the structured",
+        r"use only the structured",
+        r"based only on the structured",
+        r"based on structured financial data alone",
+    ]
+
+    return any(
+        re.search(pattern, question_lower)
+        for pattern in patterns
+    )
+
+
+def generate_structured_only_answer(
+    question,
+    company=None,
+    financial_year=None,
+):
+    """
+    Answer exclusively from structured CSV datasets.
+    Annual-report retrieval is completely bypassed.
+    """
+
+    print("\nStructured-data-only request detected.")
+    print("Skipping annual-report retrieval.")
+
+    financial_data = format_financial_data(
+        company=company,
+        financial_year=financial_year,
+    )
+
+    if "No matching structured financial records were found." in financial_data:
+        return (
+            "No matching structured financial records were found. "
+            "Check the company and financial-year filters."
+        )
+
+    api_key = os.getenv("GEMINI_API_KEY")
+
+    if not api_key:
+        raise ValueError(
+            "GEMINI_API_KEY not found. Check your .env file."
+        )
+
+    prompt = f"""
+You are a financial research assistant analysing five Indian IT companies:
+TCS, Infosys, Wipro, HCLTech and Tech Mahindra.
+
+STRICT SOURCE RESTRICTION:
+
+The user has explicitly requested an answer using structured financial
+data only.
+
+You must use ONLY the structured financial data provided below.
+Do not use annual reports, external knowledge, remembered information,
+or assumptions.
+
+Do not mention or cite annual reports.
+Do not create annual-report citations or evidence labels.
+Do not make qualitative claims about business segments, geography,
+management commentary, exceptional events, risks, or other disclosures.
+
+If the structured data does not contain information needed to answer
+part of the question, state that it is unavailable in the structured data.
+
+QUESTION:
+{question}
+
+STRUCTURED FINANCIAL DATA:
+{financial_data}
+
+INSTRUCTIONS:
+
+1. Use only the supplied structured financial data.
+2. All income statement amounts are in INR crore.
+3. All ratio values are percentages.
+4. PBT margin means profit before tax divided by revenue.
+5. PAT margin means profit for the year divided by revenue.
+6. Never call PBT margin or PAT margin an operating margin.
+7. Do not invent values or fill missing values with zero.
+8. FY2022 revenue growth is unavailable because FY2021 is outside
+   the structured dataset.
+9. Clearly identify the company and financial year for each figure.
+10. For year-on-year comparisons, calculate changes only from values
+    available in the supplied data.
+11. Distinguish percentage changes from percentage-point changes.
+12. If calculating a margin change, report the difference in percentage
+    points and, where useful, in basis points.
+13. You may calculate arithmetic comparisons from the supplied figures,
+    but do not present arithmetic associations as proven causal explanations.
+14. Do not add qualitative explanations unsupported by the structured data.
+15. Identify the structured financial dataset as the source.
+16. Keep the answer concise, professional and clearly structured.
+"""
+
+    print("\nGenerating structured-data-only answer with Gemini...")
+
+    client = genai.Client(api_key=api_key)
+
+    response = client.models.generate_content(
+        model=MODEL_NAME,
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            temperature=0.2,
+        ),
+    )
+
+    answer = response.text
+
+    if not answer:
+        return "Gemini returned an empty response."
+
+    return answer
+
+
 def generate_answer(question, company=None, financial_year=None):
+
+    # Structured-data-only questions bypass report retrieval.
+    if is_structured_only_request(question):
+        return generate_structured_only_answer(
+            question,
+            company=company,
+            financial_year=financial_year,
+        )
 
     print("\nLoading report chunks...")
 
