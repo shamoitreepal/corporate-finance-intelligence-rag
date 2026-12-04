@@ -1,50 +1,128 @@
 # Project Status
 
-Last updated: 2026-12-04 (after Task 05)
+Last updated: 2026-12-04
 
-## Completed components
-- Phase 0: architecture and decisions (Task 01).
-- Directory structure (Task 02); configuration and project files (Task 03).
-- Development environment and Git repository (Task 04).
-- Configuration loader, repository path helpers, logging setup, Gemini environment-variable reader and smoke tests (Task 05).
+## Project Overview
 
-## Existing files
-- Root: `.gitignore`, `.env.example`, `requirements.txt`, `pytest.ini`
-- `configs/`: `settings.yaml`, `companies.yaml`, `model_config.yaml`
-- `docs/`: `architecture.md`, `DECISIONS.md` (D-001 to D-027), `CHANGELOG.md`, `NEXT_STEPS.md`, `PROJECT_STATUS.md`
-- `src/utils/`: `config.py`, `paths.py`, `logging_setup.py`
-- `tests/`: `test_config.py`, `test_paths.py`, `test_logging_setup.py`
-- `src/`: package initialisers in the approved subpackages
-- `.gitkeep` in empty data, database, notebooks, evaluation, app and reports directories
+Corporate Finance Intelligence and Financial Performance Analysis Using RAG.
 
-## Task 05 implementation
-- `load_configs()` loads and structurally validates all three YAML files.
-- YAML `null` values remain Python `None`; `require_value()` raises a clear error when a required setting is missing or null at point of use.
-- Configured paths are resolved relative to the repository root and paths that are absolute or escape the repository are rejected.
-- `find_repo_root()`, `resolve_repo_path()` and `ensure_directory()` provide shared path utilities.
-- `setup_logging()` configures project console logging and optional file logging from `settings.yaml`; log directories are created on demand.
-- `get_gemini_api_key()` reads the environment-variable name from `model_config.yaml` and never prints or logs the secret.
-- Added pytest configuration and 11 smoke tests.
+The project analyses five Indian IT companies using consolidated annual reports, structured financial statements, financial ratios and a Retrieval-Augmented Generation (RAG) system.
 
-## Task 05 actual test results
-- Runtime used for this task: Python 3.13.5, pytest 9.0.2, PyYAML 6.0.3 in the working container (not the user's Windows machine).
-- Command: `python -m pytest`
-- Result: **11 passed in 0.12s**.
-- Tests cover configuration loading, five-company configuration, path resolution, rejection of paths outside the repository, preservation and required-use failure of YAML nulls, Gemini environment-variable lookup, missing-key behaviour and file logging.
-- Windows execution has not yet been verified; rerun the test suite in the user's local `.venv` after applying this update.
+## Company Universe
 
-## Current project configuration
-- Period FY2022 to FY2026; consolidated Ind AS; INR crore; debt = borrowings + lease liabilities; FCF = CFO minus capex; average balances; DuckDB at `database/finance.duckdb`.
-- Provisional and null values remain as documented in `configs/*.yaml` and D-025.
+- TCS
+- Infosys
+- Wipro
+- HCLTech
+- Tech Mahindra
 
-## Known issues
-- The commit author is a placeholder identity; replace before pushing (D-027).
-- The `.venv` from the original Task 04 environment is not included in this archive; recreate it locally.
-- No committed lock file; generate one after the user's local dependency installation.
-- `nse_symbol` values and `printed_unit` remain unverified and must be checked during the data availability audit.
-- No annual reports or financial datasets have been collected yet.
-- Sandbox cannot reach company IR sites, NSE/BSE, Hugging Face or the Gemini API (D-021).
+**Financial period:** FY2022–FY2026  
+**Reporting basis:** Consolidated financial statements  
+**Currency:** INR crore
 
-## Remaining work
-- Phase 1: data availability audit and annual report source verification.
-- Then: annual report collection, PDF audit, statement extraction, standardisation, database loading, financial analysis, RAG, evaluation and application development as specified in `architecture.md`.
+## Completed Components
+
+### 1. Project Setup
+- Project architecture and configuration.
+- Directory structure and Git repository.
+- Python development environment.
+- Configuration, path and logging utilities.
+- Gemini API configuration.
+
+### 2. Annual Report Processing
+- Collected 25 annual reports (five per company).
+- Extracted PDF pages and report text.
+- Created 28,809 text chunks.
+- Generated Gemini embeddings (3,072 dimensions).
+- Built FAISS vector index.
+- Implemented BM25 retrieval.
+- Implemented hybrid retrieval combining semantic and keyword search.
+
+### 3. Structured Financial Extraction
+- Extracted consolidated income statement data for all five companies.
+- Standardised financial amounts into INR crore.
+- Created a 25-record income statement dataset.
+- Added targeted corrections for identified extraction errors.
+- Checked key accounting relationships.
+
+Output:
+- `data/processed/income_statement_data.csv`
+
+### 4. Financial Ratio Analysis
+
+Calculated:
+- Revenue growth
+- PBT margin
+- PAT margin
+- Total expenses to revenue
+- Employee costs to revenue
+- Finance costs to revenue
+- Depreciation to revenue
+
+Output:
+- `data/processed/financial_ratios.csv`
+
+Validation:
+- 25 company-year observations.
+- Five companies.
+- Five unavailable FY2022 revenue-growth observations, because FY2021 is outside the dataset.
+
+### 5. Company Comparison
+
+Five-year average results:
+
+| Company | Revenue Growth | PBT Margin | PAT Margin |
+|---|---:|---:|---:|
+| HCLTech | 11.12% | 18.99% | 14.47% |
+| Infosys | 10.26% | 23.27% | 16.93% |
+| TCS | 8.75% | 25.61% | 19.12% |
+| Tech Mahindra | 6.51% | 11.45% | 8.56% |
+| Wipro | 4.21% | 18.04% | 13.92% |
+
+### 6. RAG Integration
+
+Integrated structured financial data with the existing annual-report RAG pipeline.
+
+The system now supports:
+- Annual-report passage retrieval.
+- Financial statement and ratio retrieval.
+- Company and financial-year filtering.
+- Combined qualitative and quantitative answers.
+- Source citations for retrieved annual-report passages.
+
+Updated file:
+- `src/rag/generate_answer.py`
+
+Testing completed:
+- Five-company average PBT margin comparison.
+- TCS versus Infosys profitability comparison.
+- Infosys FY2025 versus FY2026 financial comparison.
+
+## Current Output Files
+
+- `data/processed/extracted_pages.jsonl`
+- `data/processed/chunks.jsonl`
+- `data/processed/income_statement_data.csv`
+- `data/processed/financial_ratios.csv`
+- `reports/income_statement_extraction_review.txt`
+
+## Remaining Work
+
+1. Final numerical and citation quality checks.
+2. Review existing architecture and project documentation.
+3. Update README with installation, execution instructions, methodology and results.
+4. Final project folder and Git review.
+
+## Known Limitations
+
+- Extracted financial figures should receive final source-level verification before publication.
+- Reported operating margins and calculated PBT/PAT margins are different measures and must not be conflated.
+- Citation accuracy and retrieval completeness require further evaluation.
+- The current RAG tests do not establish accuracy for every possible question.
+- A formal evaluation framework and application-level testing remain to be completed.
+
+## Current Project Status
+
+The annual-report processing pipeline, structured financial extraction, ratio analysis and initial RAG integration are complete.
+
+The project is in its final validation and documentation stage.
