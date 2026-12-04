@@ -1,17 +1,31 @@
 # Next Steps
 
-## Exact next task: Task 05 - Config loader, paths, logging and smoke tests
+## Exact next task: Phase 1 — Company and annual-report data availability audit
 
-Using `configs/*.yaml`, the existing layout (D-022, D-024) and the environment from Task 04 (D-027):
-- `src/utils/config.py`: load and validate the three YAML files; resolve all relative paths against the repository root; raise clear errors on missing keys; expose `null` values as None and fail loudly when a required-before-use value is read while null.
-- `src/utils/paths.py`: repo-root detection and path helpers only if not folded into config.py (no duplication).
-- `src/utils/logging_setup.py`: logging driven by the `logging` section of settings.yaml; create `logs/` on demand.
-- Environment-variable reader for the Gemini key (name from `llm.api_key_env`), never logging the value.
-- `pytest.ini` and `tests/` smoke tests: config loads, five companies, paths resolve inside the repo, null handling, logging writes to a temp file.
-- Run pytest inside `.venv` and record actual results; commit.
+Task 05 (configuration loader, paths, logging and smoke tests) is complete.
 
-Prerequisite: upload the current repo zip (it includes `.git`; `.venv` is not in the zip, so recreate it per D-027 if the task needs to run code).
+Before downloading or extracting financial statements:
+1. Verify official investor-relations sources for TCS, Infosys, Wipro, HCLTech and Tech Mahindra.
+2. Verify availability of the provisional FY2022–FY2026 consolidated annual reports.
+3. Confirm exact financial year labels and report publication links.
+4. Confirm that each report contains consolidated income statement, balance sheet, cash flow statement and relevant narrative sections.
+5. Record reporting units, currency, presentation changes and any unavailable years.
+6. Verify NSE symbols and printed units from authoritative sources/reports; do not rely on the current provisional YAML values.
+7. Produce a source register and company-year availability matrix.
 
-Not in Task 05: downloading PDFs, extraction, database code, RAG code.
+Expected outputs:
+- `reports/company_availability_audit.xlsx`
+- `docs/source_register.md`
+- `docs/data_gaps.md`
 
-After Task 05: Phase 1 data availability audit (needs the user's downloaded PDFs).
+Do not begin PDF extraction until the availability audit is reviewed and the company-year scope is frozen.
+
+## Task 05 verification on the user's Windows machine
+
+The code and 11 tests passed in the working container. After applying the updated project archive locally, activate the project's `.venv` and run:
+
+```powershell
+python -m pytest
+```
+
+Expected result: 11 passed. Record any environment-specific failures before proceeding.
