@@ -1,0 +1,21 @@
+CORPORATE FINANCE RAG — COMPLETION PACK v13
+
+Apply this patch to the existing project root: D:\corp-fin-rag-updated
+
+Extract the ZIP directly into the project root and allow files to be overwritten.
+The archive contains only the completion-audit helper, its tests, documentation
+updates, and the enriched financial-fact review artifact. It does not replace
+raw PDFs, indexes, embeddings, .env, or the working application source.
+
+After extraction, run:
+
+    python scripts/final_project_audit.py
+    python -m pytest -q
+
+The audit is non-destructive. It does not approve financial facts or call Gemini.
+It writes reports/final_project_audit.json and reports release blockers separately.
+
+Important: the audit is expected to report that the full financial-data release
+is still blocked while approved facts, direct report URLs/download dates, and a
+populated validated DuckDB are missing. Do not manually change candidate rows to
+approved merely to clear the gate.

@@ -1,0 +1,78 @@
+# Project-wide settings. All paths are relative to the repository root.
+# The config loader (a later task) resolves them against the root; nothing here is absolute.
+# Convention: null = undecided, must be set before the value is used.
+#             "PROVISIONAL" = working default, to be confirmed by evaluation or the Phase 1 audit.
+
+project:
+  name: corp-fin-rag
+  title: Corporate Finance Intelligence and Financial Performance Analysis Using RAG
+
+paths:
+  data_raw: data/raw
+  annual_reports_dir: data/raw/annual_reports      # then {ticker}/ subfolders
+  data_interim: data/interim
+  data_processed: data/processed
+  statements_dir: data/processed/statements
+  text_dir: data/processed/text
+  index_dir: data/processed/indexes
+  cache_dir: data/processed/cache
+  manifest_dir: data/interim/manifest
+  database_dir: database
+  database_file: database/finance.duckdb
+  gold_sets_dir: evaluation/gold
+  eval_results_dir: evaluation/results
+  reports_dir: reports
+  logs_dir: logs
+
+files:
+  # Decided naming for source documents; example: data/raw/annual_reports/TCS/TCS_FY2026_annual_report.pdf
+  annual_report_pattern: "{ticker}_FY{fy}_annual_report.pdf"
+
+reporting:                                          # D-001, D-002, D-010
+  fy_start: 2022
+  fy_end: 2026
+  fy_end_month: 3                                    # all five companies: 31 March year end
+  fy_label_convention: ending_year                   # FY2026 = 1 Apr 2025 to 31 Mar 2026
+  fallback_fy_start: 2021                            # use FY2021-FY2025 only if a FY2026 report is unobtainable
+  fallback_fy_end: 2025
+  basis: consolidated
+  accounting_framework: Ind AS
+  reporting_currency: INR
+  normalised_unit: crore                             # all values converted to INR crore
+  crore_to_million: 10                               # 1 crore = 10 million
+
+definitions:                                         # D-003, D-004, D-012
+  debt: borrowings_plus_lease_liabilities            # borrowings-only reported alongside
+  free_cash_flow: cfo_minus_capex                    # computed by the project, not company-reported
+  use_average_balances: true                         # opening/closing average for flow-over-balance ratios
+  missing_value_policy: null_with_reason             # never zero-fill
+  ebitda: pbt_plus_finance_costs_plus_da_minus_other_income
+
+validation:                                          # D-009
+  statuses: [parsed_unverified, identity_checked, hand_verified, manual_override, failed]
+  statuses_allowed_for_ratios: [identity_checked, hand_verified, manual_override]
+
+rag_corpus:                                          # D-006
+  include_sections: [mdna, directors_report, risk_management, outlook, liquidity_capex]
+  exclude_sections: [brsr, csr]
+
+anomaly:                                             # D-013; thresholds PROVISIONAL, tune on data
+  methods: [robust_z_mad, peer_median_deviation, isolation_forest]
+  robust_z_threshold: 3.5                            # PROVISIONAL
+  peer_deviation_threshold: null                     # set after benchmarking data exists
+  isolation_forest:
+    enabled: true                                    # experiment only (small sample)
+    random_state: 42
+    contamination: null                              # set after inspecting data
+
+evaluation:
+  k_values: [1, 3, 5, 10]                            # PROVISIONAL
+  compare_configs: [dense, hybrid, hybrid_rerank]
+
+logging:
+  level: INFO
+  format: "%(asctime)s %(levelname)s %(name)s: %(message)s"
+  to_file: true
+  file: logs/app.log
+
+random_seed: 42

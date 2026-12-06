@@ -1,0 +1,5 @@
+FINAL DOCUMENT-RAG SOURCE RELEASE
+
+This source bundle contains the final application code, tests, configuration, documentation and audit reports. It intentionally excludes large runtime assets. Keep the existing data/ folder from the project's generated-assets archive in place; do not delete or rebuild it. The required assets are: 25 PDFs under data/raw/annual_reports, extracted_pages.jsonl, chunks.jsonl, and data/processed/indexes/{faiss.index,bm25.pkl,embeddings.npy,embedding_metadata.jsonl,chunks.parquet,embedding_manifest.json}.
+
+To apply: extract this ZIP into the existing D:\corp-fin-rag-updated project folder and merge/replace files. Do not overwrite the existing data/ folder. Then configure .env from .env.example and run the commands in README.md.

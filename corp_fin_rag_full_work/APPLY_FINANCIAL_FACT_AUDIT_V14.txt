@@ -1,0 +1,14 @@
+CORPORATE FINANCE RAG — FINANCIAL FACT EVIDENCE AUDIT v14
+
+1. Extract this ZIP into your existing project folder:
+   D:\\corp-fin-rag-updated
+   Allow files to merge. Do not delete or replace your data folders.
+
+2. Open PowerShell in D:\\corp-fin-rag-updated and run:
+   python scripts/audit_financial_fact_candidates.py
+
+3. The script creates:
+   reports/financial_fact_evidence_audit.csv
+   reports/financial_fact_evidence_audit_summary.json
+
+This is an evidence-triage step only. It does NOT approve facts or load the database.

@@ -1,0 +1,10 @@
+{
+  "expected_company_years": 25,
+  "pdfs_processed": 25,
+  "pages_extracted": 11016,
+  "empty_text_pages": 19,
+  "header_footer_lines_removed": 52433,
+  "page_records": 11016,
+  "failures": [],
+  "output_file": "D:\\corp-fin-rag-updated\\data\\processed\\text\\extracted_pages.jsonl"
+}
