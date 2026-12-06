@@ -1,0 +1,16 @@
+﻿company,financial_year,statement_type,line_item,component,crossyear_status,primary_value_as_printed,comparative_value_as_printed,primary_source_fy,comparative_source_fy,primary_pdf_page,comparative_pdf_page,primary_flags,resolution_status
+HCLT,FY2022,cash_flow,investing_cash_flow,,mismatch_parse_risk,-5730,1477,FY2022,FY2023,307,287,wrapped_label;single_value,unresolved_requires_review
+TCS,FY2022,balance_sheet,trade_receivables,billed,mismatch_parse_risk,34074,145,FY2022,FY2023,243,190,wrapped_label,unresolved_requires_review
+TCS,FY2022,cash_flow,purchase_ppe,,mismatch_parse_risk,135,-2483,FY2022,FY2023,250,194,wrapped_label,unresolved_requires_review
+TECHM,FY2022,cash_flow,investing_cash_flow,,mismatch_parse_risk,-54501,4815,FY2022,FY2023,444,448,single_value,unresolved_requires_review
+TECHM,FY2022,cash_flow,net_change_cash,,mismatch_parse_risk,-17,11002,FY2022,FY2023,445,449,wrapped_label,unresolved_requires_review
+TECHM,FY2024,cash_flow,investing_cash_flow,,mismatch_parse_risk,-13137,-7911,FY2024,FY2025,436,552,,unresolved_requires_review
+TECHM,FY2024,cash_flow,purchase_ppe_and_intangibles,,mismatch_parse_risk,-7911,534,FY2024,FY2025,436,552,wrapped_label,unresolved_requires_review
+TECHM,FY2025,cash_flow,financing_cash_flow,,restatement_candidate,-58343,-57992,FY2025,FY2026,553,557,,unresolved_requires_review
+TECHM,FY2025,cash_flow,investing_cash_flow,,mismatch_parse_risk,-5935,-232,FY2025,FY2026,552,556,wrapped_label,unresolved_requires_review
+TECHM,FY2025,cash_flow,purchase_ppe_and_intangibles,,mismatch_parse_risk,1106,-5935,FY2025,FY2026,552,556,wrapped_label,unresolved_requires_review
+WIPRO,FY2023,income_statement,other_income,,mismatch_parse_risk,22657,22746,FY2023,FY2024,234,247,marker_unverified;column_order_unverified,unresolved_requires_review
+WIPRO,FY2023,income_statement,total_expenses,,mismatch_parse_risk,779819,779908,FY2023,FY2024,234,247,marker_unverified;column_order_unverified,unresolved_requires_review
+WIPRO,FY2023,income_statement,total_income,,mismatch_parse_risk,927533,927622,FY2023,FY2024,234,247,marker_unverified;column_order_unverified,unresolved_requires_review
+WIPRO,FY2024,balance_sheet,non_controlling_interests,,mismatch_parse_risk,589,1340,FY2024,FY2025,245,270,marker_unverified;single_value,unresolved_requires_review
+WIPRO,FY2024,cash_flow,investing_cash_flow,,mismatch_parse_risk,-84065,11680,FY2024,FY2025,251,276,marker_unverified;single_value,unresolved_requires_review

@@ -1,0 +1,42 @@
+# Initial company universe (D-001, D-002). Five Indian listed IT services companies.
+# ticker  = project-internal id, used in file names, chunk ids and database keys.
+# null    = not yet verified; filled in during the Phase 1 data availability audit.
+# printed_unit and report availability must come from the PDFs, never from assumption.
+
+defaults:
+  sector: IT services
+  exchange: NSE
+  fy_end_month: 3
+  basis: consolidated
+  accounting_framework: Ind AS
+
+companies:
+  - ticker: TCS
+    legal_name: Tata Consultancy Services Limited
+    nse_symbol: TCS
+    printed_unit: null            # confirm from annual report pages (Phase 1)
+    annual_reports: {}            # fy -> status, filled by the Phase 1 audit
+
+  - ticker: INFY
+    legal_name: Infosys Limited
+    nse_symbol: INFY
+    printed_unit: null
+    annual_reports: {}
+
+  - ticker: WIPRO
+    legal_name: Wipro Limited
+    nse_symbol: WIPRO
+    printed_unit: null
+    annual_reports: {}
+
+  - ticker: HCLT
+    legal_name: HCL Technologies Limited
+    nse_symbol: HCLTECH           # project ticker HCLT differs from the NSE symbol; confirm in Phase 1
+    printed_unit: null
+    annual_reports: {}
+
+  - ticker: TECHM
+    legal_name: Tech Mahindra Limited
+    nse_symbol: TECHM
+    printed_unit: null
+    annual_reports: {}

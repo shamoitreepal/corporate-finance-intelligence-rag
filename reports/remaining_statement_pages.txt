@@ -1,0 +1,1937 @@
+
+======================================================================
+('TCS', 'FY2026', 167)
+======================================================================
+Statutory Reports
+Corporate Overview
+Financial Statements
+C onsol i d ated F i nanci al S tatem ents
+1 9 7
+Consolidated Statement of Profit and Loss
+(H crores)
+N ote
+Y ear ended
+March 31, 2026
+Y ear ended
+March 31, 2025
+Revenue from operations
+12
+2,67,021
+2,55,324
+Other income
+13
+4,402
+3,962
+TOTAL IN COME
+2, 7 1, 423
+2, 59, 286
+Expenses
+Employee benefit expenses
+14
+1,54,994
+1,45,788
+Cost of equipment and software licences
+15(a)
+4,399
+11,648
+Finance costs
+16
+1,227
+796
+Depreciation and amortisation expense
+5,560
+5,242
+Other expenses
+15(b)
+35,230
+30,481
+TOTAL EX PEN SES
+2, 01, 410
+1, 93, 955
+PROFIT BEFORE EX CEPTION AL ITEMS AN D TAX
+7 0, 013
+ 65, 331
+Exceptional items
+Re-structuring expenses
+25
+1,388
+ -
+Statutory impact of new Labour Codes
+26
+2,128
+ -
+Provision towards legal claim
+20
+1,010
+ -
+PROFIT BEFORE TAX
+65, 487
+65, 331
+Tax expense
+Current tax
+17
+16,388
+ 16,910
+Deferred tax
+17
+(355)
+(376)
+TOTAL TAX EX PEN SE
+16, 033
+ 16, 534
+PROFIT FOR TH E Y EAR
+ 49, 454
+ 48, 7 97
+OTH ER COMPREH EN SIV E IN COME (OCI)
+Items that will not be reclassified subseq uently to profit or loss
+ 
+ 
+Remeasurement of defined employee benefit plans
+482
+(106)
+ 
+ 
+Net change in fair values of investments in equity shares carried at fair value through OCI
+ 35
+ (24)
+Income tax on items that will not be reclassified subseq uently to profit or loss
+ (114)
+ 18
+Items that will be reclassified subseq uently to profit or loss
+ 
+ 
+Net change in fair values of investments other than equity shares carried at fair value through OCI
+ (1,066)
+ 593
+ 
+ 
+Net change in intrinsic value of derivatives designated as cash flow hedges
+(9)
+1
+ 
+ 
+Net change in time value of derivatives designated as cash flow hedges
+ -
+ (9)
+ 
+ 
+Exchange differences on translation of financial statements of foreign operations
+3,149
+262
+Income tax on items that will be reclassified subseq uently to profit or loss
+273
+(146)
+TOTAL OTH ER COMPREH EN SIV E IN COME / (LOSSES)
+2, 7 50
+589
+TOTAL COMPREH EN SIV E IN COME FOR TH E Y EAR
+52, 204
+ 49, 386
+Profit for the year attributable to:
+Shareholders of the Company
+ 49,210
+48,553
+Non-controlling interests
+ 244
+244
+ 49, 454
+ 48, 7 97
+Other comprehensive income for the year attributable to:
+Shareholders of the Company
+2,711
+571
+Non-controlling interests
+39
+ 18
+2, 7 50
+589
+Total comprehensive income for the year attributable to:
+Shareholders of the Company
+51,921
+49,124
+Non-controlling interests
+ 283
+ 262
+52, 204
+ 49, 386
+Earnings per eq uity share:- Basic and diluted (J)
+18
+136.01
+134.19
+Weighted average number of equity shares
+361,80,87,518
+361,80,87,518
+As per our report of even date attached
+For and on behalf of the Board
+For B S R & Co. LLP
+K Krithivasan
+Aarthi Subramanian
+Ch ar t er ed Accou nt ant s
+CE O and Managing Dir ect or
+E x ecu t iv e Dir ect or – P r esident and CO O
+Firm' s registration no: 101248W/W-100022
+DIN: 10106739
+DIN: 07121802
+Aniruddha Godbole
+Samir Seksaria
+Y ashaswin Sheth
+P ar t ner
+CF O
+Com pany Secr et ar y
+Membership No: 105149
+Mu m bai, Apr il 9 , 2 0 2 6
+Mu m bai, Apr il 9 , 2 0 2 6
+N OTES FORMIN G PART OF CON SOLIDATED FIN AN CIAL STATEMEN TS
+
+======================================================================
+('Infosys', 'FY2022', 233)
+======================================================================
+Infosys Integrated Annual Report 2021-22
+266
+Introduction 
+Delivering 
+value
+Governance
+BRSR
+Statutory 
+reports
+Consolidated
+Financial 
+statements
+Strategy 
+review
+Approaching 
+value creation
+Consolidated Statement of Profit and Loss 
+in ₹ crore, except equity share and per equity share data
+Particulars
+Note
+Year ended March 31,
+2022 
+2021 
+Revenue from operations
+2.18
+1,21,641 
+1,00,472 
+Other income, net
+2.19
+ 2,295 
+ 2,201 
+Total income
+ 1,23,936 
+ 1,02,673 
+Expenses
+Employee benefit expenses
+2.22
+ 63,986 
+ 55,541 
+Cost of technical sub-contractors
+ 12,606 
+ 7,084 
+Travel expenses
+ 827 
+ 554 
+Cost of software packages and others
+2.20
+ 6,811 
+ 4,223 
+Communication expenses
+ 611 
+ 634 
+Consultancy and professional charges
+ 1,885 
+ 1,261 
+Depreciation and amortization expenses
+2.2, 2.4.2 & 
+2.21
+ 3,476 
+ 3,267 
+Finance cost
+ 200 
+ 195 
+Other expenses
+2.20
+ 3,424 
+ 3,286 
+Total expenses
+ 93,826 
+ 76,045 
+Profit before tax
+ 30,110 
+ 26,628 
+Tax expense
+Current tax
+2.17
+ 7,811 
+ 6,672 
+Deferred tax
+2.17
+ 153 
+ 533 
+Profit for the period
+ 22,146 
+ 19,423
+
+======================================================================
+('Infosys', 'FY2023', 273)
+======================================================================
+Infosys Integrated Annual Report 2022-23
+301
+(In ₹ crore, except equity share and per equity share data)
+Particulars
+ Note
+Year ended March 31,
+2023
+2022
+Revenue from operations
+2.18
+ 1,46,767
+ 1,21,641
+Other income, net
+2.19
+ 2,701
+ 2,295
+Total income
+ 
+ 1,49,468
+ 1,23,936
+Expenses
+ 
+ 
+ 
+Employee benefit expenses
+2.22
+ 78,359
+ 63,986
+Cost of technical sub-contractors
+ 
+ 14,062
+ 12,606
+Travel expenses
+ 
+ 1,525
+ 827
+Cost of software packages and others
+2.20
+ 10,902
+ 6,811
+Communication expenses
+ 
+ 713
+ 611
+Consultancy and professional charges
+ 
+ 1,684
+ 1,885
+Depreciation and amortization expenses
+2.2, 2.4.2 and 2.21
+ 4,225
+ 3,476
+Finance cost
+ 
+ 284
+ 200
+Other expenses
+2.20
+ 4,392
+ 3,424
+Total expenses
+ 
+ 1,16,146
+ 93,826
+Profit before tax
+ 
+ 33,322
+ 30,110
+Tax expense:
+ 
+ 
+ 
+Current tax
+2.17
+ 9,287
+ 7,811
+Deferred tax
+2.17
+ (73)
+ 153
+Profit for the period
+ 
+ 24,108
+ 22,146
+Consolidated Statement of Profit and Loss
+
+======================================================================
+('Infosys', 'FY2024', 272)
+======================================================================
+Infosys Integrated Annual Report 2023-24
+299
+Consolidated Statement of Profit and Loss
+(In ₹ crore, except equity share and per equity share data)
+Particulars
+Note
+Year ended March 31,
+2024
+2023
+Revenue from operations
+2.18
+ 153,670
+ 146,767
+Other income, net
+2.19
+ 4,711
+ 2,701
+Total income
+ 
+ 1,58,381
+ 1,49,468
+Expenses
+ 
+ 
+ 
+Employee benefit expenses
+2.22
+ 82,620
+ 78,359
+Cost of technical sub-contractors
+ 
+ 12,232
+ 14,062
+Travel expenses
+ 
+ 1,759
+ 1,525
+Cost of software packages and others
+2.20
+ 13,515
+ 10,902
+Communication expenses
+ 
+ 677
+ 713
+Consultancy and professional charges
+ 
+ 1,726
+ 1,684
+Depreciation and amortization expenses
+2.2, 2.4.2 and 2.21
+ 4,678
+ 4,225
+Finance cost
+ 
+ 470
+ 284
+Other expenses
+2.20
+ 4,716
+ 4,392
+Total expenses
+ 
+ 1,22,393
+ 1,16,146
+Profit before tax
+ 
+ 35,988
+ 33,322
+Tax expense:
+ 
+ 
+ 
+Current tax
+2.17
+ 8,390
+ 9,287
+Deferred tax
+2.17
+ 1,350
+ (73)
+Profit for the year
+ 
+ 26,248
+ 24,108
+Other comprehensive income
+ 
+ 
+ 
+Items that will not be reclassified subsequently to profit or loss
+ 
+ 
+ 
+Remeasurement of the net defined benefit liability / asset, net
+2.22
+ 120
+ 8
+Equity instruments through other comprehensive income, net
+2.5
+ 19
+ (7)
+ 
+ 
+ 139
+ 1
+Items that will be reclassified subsequently to profit or loss
+ 
+ 
+ 
+Fair value changes on derivatives designated as cash flow hedge, net
+2.11
+ 11
+ (7)
+Exchange differences on translation of foreign operations
+ 
+ 226
+ 776
+Fair value changes on investments, net
+2.5
+ 144
+ (256)
+ 
+ 
+ 381
+ 513
+Total other comprehensive income / (loss), net of tax
+ 
+ 520
+ 514
+Total comprehensive income for the year
+ 
+ 26,768
+ 24,622
+
+======================================================================
+('Infosys', 'FY2025', 276)
+======================================================================
+Infosys Integrated Annual Report 2024-25
+304
+Consolidated Statement of Profit and Loss
+(In ₹ crore, except equity share and per equity share data)
+Particulars
+Note
+Year ended March 31,
+2025
+2024
+Revenue from operations
+2.18
+ 162,990 
+ 153,670 
+Other income, net
+2.19
+ 3,600 
+ 4,711 
+Total income
+ 
+ 166,590 
+ 158,381 
+Expenses
+ 
+ 
+ 
+Employee benefit expenses
+2.22
+ 85,950 
+ 82,620 
+Cost of technical sub-contractors
+ 
+ 12,937 
+ 12,232 
+Travel expenses
+ 
+ 1,894 
+ 1,759 
+Cost of software packages and others
+2.20
+ 15,911 
+ 13,515 
+Communication expenses
+ 
+ 620 
+ 677 
+Consultancy and professional charges
+ 
+ 1,655 
+ 1,726 
+Depreciation and amortization expenses
+2.2, 2.4.2 and 2.21
+ 4,812 
+ 4,678 
+Finance cost
+ 
+ 416 
+ 470 
+Other expenses
+2.20
+ 4,787 
+ 4,716 
+Total expenses
+ 
+ 128,982 
+ 122,393 
+Profit before tax
+ 
+ 37,608 
+ 35,988 
+Tax expense:
+ 
+ 
+ 
+Current tax
+2.17
+ 12,130 
+ 8,390 
+Deferred tax
+2.17
+ (1,272)
+ 1,350 
+Profit for the year
+ 
+ 26,750 
+ 26,248 
+Other comprehensive income 
+ 
+ 
+ 
+Items that will not be reclassified subsequently to profit or loss
+ 
+ 
+ 
+Remeasurement of the net defined benefit liability/asset, net
+2.22
+ (92)
+ 120 
+Equity instruments through other comprehensive income, net
+2.5
+ 19 
+ 19 
+ 
+ 
+ (73)
+ 139 
+Items that will be reclassified subsequently to profit or loss
+ 
+ 
+ 
+Fair value changes on derivatives designated as cash flow hedge, net
+2.11
+ (24)
+ 11 
+Exchange differences on translation of foreign operations
+ 
+ 357 
+ 226 
+Fair value changes on investments, net
+2.5
+ 199 
+ 144 
+ 
+ 
+ 532 
+ 381 
+Total other comprehensive income / (loss), net of tax 
+ 
+ 459 
+ 520 
+Total comprehensive income for the year
+ 
+ 27,209 
+ 26,768
+
+======================================================================
+('Infosys', 'FY2026', 287)
+======================================================================
+Infosys Integrated Annual Report 2025-26
+318
+Consolidated Statement of Profit and Loss
+(In ` crore, except equity share and per equity share data)
+Particulars
+Note
+Year ended March 31,
+2026
+2025
+Revenue from operations
+2.18
+ 1,78,650 
+ 1,62,990 
+Other income, net
+2.19
+ 4,322 
+ 3,600 
+Total income
+ 
+ 1,82,972 
+ 1,66,590 
+Expenses
+ 
+ 
+ 
+Employee benefit expenses
+2.22
+ 95,094 
+ 85,950 
+Cost of technical sub-contractors
+ 
+ 15,421 
+ 12,937 
+Travel expenses
+ 
+ 2,097 
+ 1,894 
+Cost of software packages and others
+2.20
+ 15,722 
+ 15,911 
+Communication expenses
+ 
+ 603 
+ 620 
+Consultancy and professional charges
+ 
+ 2,090 
+ 1,655 
+Depreciation and amortization expenses
+2.2, 2.4.2 and 2.21
+ 4,902 
+ 4,812 
+Finance cost
+ 
+ 416 
+ 416 
+Other expenses
+2.20
+ 5,343 
+ 4,787 
+Total expenses
+ 
+ 1,41,688 
+ 1,28,982 
+Profit before exceptional item and tax
+ 
+ 41,284 
+ 37,608 
+Exceptional item
+ 
+ 
+ 
+Impact of Labour Codes
+2.20.1
+ 1,289 
+ –
+Profit before tax
+ 
+ 39,995 
+ 37,608 
+Tax expense:
+ 
+ 
+ 
+Current tax
+2.17
+ 11,767 
+ 12,130 
+Deferred tax
+2.17
+ (1,246)
+ (1,272)
+Profit for the year
+ 
+ 29,474 
+ 26,750 
+Other comprehensive income 
+ 
+ 
+ 
+Items that will not be reclassified subsequently to profit or loss
+ 
+ 
+ 
+Remeasurement of the net defined benefit liability / asset, net
+2.22
+ (288)
+ (92)
+Equity instruments through other comprehensive income, net
+2.5
+ 397 
+ 19 
+ 
+ 
+ 109 
+ (73)
+Items that will be reclassified subsequently to profit or loss
+ 
+ 
+ 
+Fair value changes on derivatives designated as cash flow hedge, net
+2.11
+ (1)
+ (24)
+Exchange differences on translation of foreign operations
+ 
+ 3,256 
+ 357 
+Fair value changes on investments, net
+2.5
+ (27)
+ 199 
+ 
+ 
+ 3,228 
+ 532 
+Total other comprehensive income / (loss), net of tax 
+ 
+ 3,337 
+ 459 
+Total comprehensive income for the year
+ 
+ 32,811 
+ 27,209
+
+======================================================================
+('Wipro', 'FY2026', 284)
+======================================================================
+310
+WIPRO   INTEGRATED ANNUAL REPORT 2025-26
+STATUTORY REPORTS AND FINANCIAL STATEMENTS
+CONSOLIDATED FINANCIAL STATEMENT UNDER IND AS
+Notes
+Year ended 
+March 31, 2026
+Year ended 
+March 31, 2025
+INCOME
+	
+Revenue from operations
+22
+926,240
+890,884
+	
+Other income
+23
+38,737
+38,840
+Total income (A)
+964,977
+929,724
+EXPENSES
+Purchases of stock-in-trade
+5,755
+2,967
+Changes in inventories of stock-
+in-trade
+24
+171
+195
+Employee benefits expense
+25
+555,855
+533,477
+Finance costs
+26
+14,577
+14,770
+Depreciation, amortisation and 
+impairment expense
+29,107
+29,579
+Sub-contracting and technical 
+fees
+107,668
+100,148
+Facility expenses
+15,886
+16,067
+Software license expense for 
+internal use
+21,720
+19,338
+Travel
+13,882
+14,095
+Communication
+3,414
+3,842
+Legal and professional charges
+10,199
+11,270
+Marketing and brand building
+3,480
+3,591
+Lifetime expected credit loss
+2,838
+324
+Other expenses
+27
+7,260
+5,358
+Total expenses (B)
+791,812
+755,021
+Profit before share of net profit/(loss) 
+of associate and joint venture
+173,165
+174,703
+Share of net profit/(loss) of associate 
+and joint venture accounted for using 
+the equity method (C)
+9
+257
+254
+Profit before tax (A)-(B)+(C)
+173,422
+174,957
+Tax expense
+Current tax
+28
+42,665
+45,405
+Deferred tax
+28
+(1,898)
+(2,628)
+Total tax expense
+40,767
+42,777
+Profit for the year
+132,655
+132,180
+Other Comprehensive Income (OCI)
+Items that will not be reclassified to 
+profit or loss:
+	
+Remeasurements of the defined 
+benefit plans, net
+25
+142
+323
+	
+Net change in fair value of 
+investment in equity instruments 
+measured at  
+fair value through OCI
+(1,452)
+(3,619)
+	
+Income taxes relating to items  
+that will not be reclassified to 
+profit or loss
+28
+(6)
+94
+(I in millions, except share and per share data, unless otherwise stated)
+Consolidated Statements of Profit and Loss
+
+======================================================================
+('HCLTech', 'FY2024', 288)
+======================================================================
+HCLTech Annual Report 2023-24
+286
+&RQVROLGDWHG6WDWHPHQWRI3UR¿WDQG/RVV
+(All amounts in crores of `, except share data and as stated otherwise)
+Note
+No.
+Year ended
+31 March 2024
+31 March 2023
+I
+Revenue
+5HYHQXHIURPRSHUDWLRQV
+
+
+
+2WKHULQFRPH
+
+
+
+Total income
+ 111,408 
+ 102,814 
+II
+Expenses
+3XUFKDVHRIVWRFNLQWUDGH
+
+
+&KDQJHVLQLQYHQWRULHVRIVWRFNLQWUDGH
+
+
+
+(PSOR\HHEHQH¿WVH[SHQVH
+
+
+
+2XWVRXUFLQJFRVWV
+
+
+)LQDQFHFRVWV
+
+
+
+'HSUHFLDWLRQDQGDPRUWL]DWLRQH[SHQVH
+
+
+2WKHUH[SHQVHV
+
+
+
+Total expenses
+ 90,441 
+ 83,326 
+III
+3UR¿WEHIRUHWD[
+ 20,967 
+ 19,488 
+IV
+Tax expense
+
+&XUUHQWWD[
+
+
+'HIHUUHGWD[FKDUJHFUHGLW
+
+
+Total tax expense
+ 5,257 
+ 4,643 
+V
+3UR¿WIRUWKH\HDU
+15,710
+14,845
+VI
+Other comprehensive income (loss)
+
+$
+L,WHPVWKDWZLOOQRWEHUHFODVVL¿HGWRVWDWHPHQWRISUR¿WDQGORVV
+
+
+%
+LL,QFRPHWD[UHODWLQJWRLWHPVWKDWZLOOQRWEHUHFODVVL¿HGWRVWDWHPHQWRISUR¿W
+and loss
+
+
+L,WHPVWKDWZLOOEHUHFODVVL¿HGWRVWDWHPHQWRISUR¿WDQGORVV
+
+
+LL,QFRPHWD[UHODWLQJWRLWHPVWKDWZLOOEHUHFODVVL¿HGWRVWDWHPHQWRISUR¿WDQG
+loss
+
+
+Total other comprehensive income, net of tax
+855
+ 1,301 
+VII
+Total comprehensive income for the year
+16,565
+ 16,146
+
+======================================================================
+('HCLTech', 'FY2025', 337)
+======================================================================
+329
+HCLTech Annual Repor 2024-25
+Note 
+No.
+Year ended
+31 March 2025
+31 March 2024
+I
+Revenue
+Revenue from operations
+3.19
+117,055
+109,913
+Other income
+3.20
+2,485
+1,495
+Total income
+119,540
+111,408
+II
+Expenses
+Purchase of stock-in-trade
+1,976
+1,754
+Changes in inventories of stock-in-trade
+3.21
+52
+43
+Employee benefits expense
+3.22
+66,755
+62,480
+Outsourcing costs
+15,162
+14,578
+Finance costs
+3.23
+644
+553
+Depreciation and amorization expense
+4,084
+4,173
+Other expenses
+3.24
+7,606
+6,860
+Total expenses
+96,279
+90,441
+III
+Profit before tax
+23,261
+20,967
+IV
+Tax expense
+3.25
+Current tax
+5,161
+4,626
+Deferred tax charge
+701
+631
+Total tax expense
+5,862
+5,257
+V
+Profit for the year
+17,399
+15,710
+VI
+Other comprehensive income (loss)
+3.26
+(A)
+(i)
+Items that will not be reclassified to statement of profit and 
+loss
+(1)
+32
+(ii)
+Income tax relating to items that will not be reclassified to 
+statement of profit and loss
+20
+(8)
+(B)
+(i)
+Items that will be reclassified to statement of profit and loss
+681
+943
+(ii)
+Income tax relating to items that will be reclassified to 
+statement of profit and loss
+5
+(112)
+Total other comprehensive income (loss), net of tax
+705
+855
+Consolidated Statement of Profit and Loss
+(All amounts in crores of ₹, except share data and as stated otherwise)
+
+======================================================================
+('Tech_Mahindra', 'FY2022', 439)
+======================================================================
+Integrated Reporting
+ Consolidated
+Strategy Review
+Corporate Overview
+Financial Statements
+Statutory Reports
+437 
+Consolidated Statement of Profit and Loss
+For the year ended March 31, 2022
+` in Million except Earnings per share
+Note 
+No.
+For the year ended 
+March 31, 2022
+March 31, 2021
+I
+Revenue from Operations
+ 446,460 
+ 378,551 
+II
+Other Income
+30
+ 11,123 
+ 7,871 
+III
+Total Income (I +II)
+ 457,583 
+ 386,422 
+IV
+EXPENSES
+Employee Benefit Expense
+31
+ 222,859 
+ 192,973 
+Subcontracting Expenses
+ 69,571 
+ 49,743 
+Finance Costs
+32
+ 1,626 
+ 1,740 
+Depreciation and Amortisation Expense
+33
+ 15,204 
+ 14,577 
+Other Expenses
+34
+ 73,830 
+ 67,365 
+Impairment of Goodwill and Non Current Assets
+49&50
+ - 
+ 507 
+Total Expenses
+ 383,090 
+ 326,905 
+V
+Share in Profit of Associates / Joint Venture
+ 28 
+ 12 
+VI
+Profit before Tax (III-IV+V)
+ 74,521 
+ 59,529 
+VII
+Less: Tax Expense
+56
+Current Tax
+ 17,421 
+ 18,115 
+Deferred Tax
+ 799 
+ (2,116)
+Total Tax Expense
+ 18,220 
+ 15,999 
+VIII
+Profit after tax (VI-VII)
+ 56,301 
+ 43,530 
+Profit for the period attributable to:
+ 56,301 
+ 43,530 
+Owners of the Company
+ 55,661 
+ 44,280 
+Non Controlling Interests
+ 640 
+ (750)
+IX
+Other Comprehensive Income
+A
+I.	
+Items that will not be reclassified to Profit or Loss
+	
+(a)	 Remeasurements of the Defined Benefit  
+Liabilities - gain/(loss)
+ (357)
+ 88 
+	
+(b)	 Equity Instruments through Other Comprehensive  
+Income - gain/(loss)
+ - 
+ 2,215 
+II.	 Income Tax relating to items that will not be reclassified  
+to Profit or Loss
+ 276 
+ (717)
+B
+I. 	 Items that will be subsequently reclassified to Profit or Loss
+	
+(a) 	Exchange differences in translating the Financial Statements 
+of Foreign Operations - gain/(loss) (net)
+ 544 
+ 181 
+	
+(b)	 Effective portion of gains /(loss)on Designated Portion of 
+Hedging Instruments in a Cash Flow Hedge (net)
+ 2,245 
+ 3,423 
+II.	 Income Tax relating to items that will be reclassified to Profit or 
+Loss
+ (396)
+ (953)
+Total Other Comprehensive Income / (Loss) (A+B)
+ 2,312 
+ 4,237 
+X
+Total Comprehensive Income (VIII+IX)
+ 58,613 
+ 47,767 
+Total Comprehensive Income for the period attributable to:
+ 58,613 
+ 47,767 
+Owners of the Company
+ 57,949 
+ 48,415 
+Non Controlling Interests
+ 664 
+ (648)
+Earnings per Equity Share (Face Value ` 5) in `
+60
+Basic
+ 63.32 
+ 50.64 
+Diluted
+ 62.81 
+ 50.19 
+See accompanying notes forming part of the Consolidated  
+Financial Statements
+1 to 63
+As per our report of even date attached
+For B S R & Co. LLP	
+For Tech Mahindra Limited
+Chartered Accountants
+Firm Registration No.101248W/W-100022	
+C. P. Gurnani	
+T. N. Manoharan	
+Manoj Bhat
+	
+Managing Director & CEO	
+Director	
+Director
+Jamil Khatri
+Partner	
+Milind Kulkarni	
+Anil Khatri
+Membership No.102527	
+Chief Financial Officer	
+Company Secretary
+Mumbai, India	
+Mumbai, India
+Date: May 13, 2022	
+Date: May 13, 2022
+
+======================================================================
+('Tech_Mahindra', 'FY2023', 443)
+======================================================================
+326-546
+CORPORATE 
+STRATEGY 
+INTEGRATED 
+STATUTORY 
+FINANCIAL 
+OVERVIEW
+REVIEW
+REPORTING
+REPORTS
+STATEMENTS
+441
+INTEGRATED ANNUAL REPORT 2022-23
+ Consolidated
+Consolidated Statement of Profit and Loss
+For the year ended March 31, 2023
+` in Million except Earnings per share
+Note 
+No.
+For the year ended 
+March 31, 2023
+March 31, 2022
+I
+Revenue from Operations
+53
+ 532,902 
+ 446,460 
+II
+Other Income
+30
+ 9,650 
+ 11,123 
+III
+Total Income (I +II)
+ 542,552 
+ 457,583 
+IV
+EXPENSES
+Employee Benefit Expense
+31
+ 276,918 
+ 222,859 
+Subcontracting Expenses
+ 80,002 
+ 69,571 
+Finance Costs
+32
+ 3,256 
+ 1,626 
+Depreciation and Amortisation Expense
+33
+ 19,567 
+ 15,204 
+Other Expenses
+34
+ 95,694 
+ 73,830 
+Impairment of Goodwill and Non Current Assets
+49
+ 2,370 
+ - 
+Total Expenses
+ 477,807 
+ 383,090 
+V
+Share in Profit / (Loss) of Associates / Joint Venture
+ (290)
+ 28 
+VI
+Profit before Tax (III-IV+V)
+ 64,455 
+ 74,521 
+VII
+Less: Tax Expense
+Current Tax
+ 19,514 
+ 17,421 
+Deferred Tax
+ (3,629)
+ 799 
+Total Tax Expense
+ 15,885 
+ 18,220 
+VIII
+Profit after tax (VI-VII)
+ 48,570 
+ 56,301 
+Profit for the period attributable to:
+ 48,570 
+ 56,301 
+Owners of the Company
+ 48,313 
+ 55,661 
+Non Controlling Interests
+ 257 
+ 640 
+IX
+Other Comprehensive Income
+A
+I. 	 Items that will not be reclassified to Profit or Loss
+	
+(a) 	Remeasurements of the Defined Benefit Liabilities - gain/(loss)
+ 192 
+ (357)
+	
+(b) 	Equity Instruments through Other Comprehensive Income - 
+gain/(loss)
+ (188)
+ - 
+II. 	 Income Tax relating to items that will not be reclassified to Profit or 
+Loss
+ (15)
+ 276 
+B
+I. 	 Items that will be subsequently reclassified to Profit or Loss
+	
+(a)	 Exchange differences in translating the Financial Statements 
+of Foreign Operations - gain/(loss) (net)
+ 5,419 
+ 544 
+	
+(b) 	Effective portion of gains /(loss)on Designated Portion of 
+Hedging Instruments in a Cash Flow Hedge (net)
+ (3,146)
+ 2,245 
+II. 	 Income Tax relating to items that will be reclassified to Profit or Loss
+ 886 
+ (396)
+Total Other Comprehensive Income (A+B)
+ 3,148 
+ 2,312 
+X
+Total Comprehensive Income (VIII+IX)
+ 51,718 
+ 58,613 
+Total Comprehensive Income for the period attributable to:
+ 51,718 
+ 58,613 
+Owners of the Company
+ 51,376 
+ 57,949 
+Non Controlling Interests
+ 342 
+ 664 
+Earnings per Equity Share (Face Value ` 5) in `
+59
+Basic
+ 54.76 
+ 63.32 
+Diluted
+ 54.54 
+ 62.81 
+See accompanying notes forming part of the Consolidated Financial 
+Statements
+1 to 62
+As per our report of even date attached
+For B S R & Co. LLP	
+For Tech Mahindra Limited
+Chartered Accountants
+Firm Registration No.101248W/W-100022	 Anand Mahindra	
+C. P. Gurnani	
+	 Mukti Khaire
+	
+Chairman	
+Managing Director & CEO	
+	 Director
+	
+(DIN:00004695)	
+(DIN:00018234)	
+	 (DIN:08356551)
+Venkataramanan Vishwanath	
+M. Rajyalakshmi Rao	
+Shikha Sharma	
+	 Penelope Fowler
+Partner	
+Director	
+Director	
+	 Director
+Membership No. 113156	
+(DIN:00009420)	
+(DIN:00043265)	
+	 (DIN:09591815)
+	
+T. N. Manoharan	
+Rohit Anand	
+	 Anil Khatri
+	
+Director	
+Chief Financial Officer	
+	 Company Secretary
+	
+(DIN:01186248)	
+	
+	 (FCS:9360)
+Pune, India 	
+Pune, India,
+Date: April 27, 2023	
+Date: April 27, 2023
+
+======================================================================
+('Tech_Mahindra', 'FY2024', 435)
+======================================================================
+SCALE AT SPEED  |  FINANCIAL STATEMENTS
+431
+As per our report of even date  attached 
+For B S R & Co. LLP 
+For Tech Mahindra Limited
+Chartered Accountants
+Firm Registration No.101248W/W-100022
+Anand G. Mahindra
+Mohit Joshi 
+Manoj Bhat 
+Chairman
+Managing Director & CEO 
+Director 
+DIN : 00004695)
+(DIN:08339247)
+(DIN:05205447)
+Venkataramanan Vishwanath
+Haigreve Khaitan 
+Shikha Sharma 
+Mukti Khaire 
+Partner
+Director 
+Director 
+Director 
+Membership No. 113156
+(DIN:00005290)
+(DIN:00043265)
+(DIN:08356551)
+Rajyalakshmi Rao 
+T. N. Manoharan 
+Anish Shah 
+Director 
+Director 
+Director 
+(DIN:00009420)
+(DIN:01186248)
+(DIN:02719429) 
+Penelope Fowler 
+Rohit Anand
+Anil Khatri 
+Director 
+Chief Financial Officer
+Company Secretary 
+(DIN:09591815)
+(M.ship No.: F9360)
+Bengaluru, India
+Bengaluru, India
+Date: April 25, 2024
+Date: April 25, 2024
+Consolidated Statement of Profit and Loss
+For the year ended March 31, 2024
+` in Million except Earnings per share
+Note 
+No.
+For the year ended 
+March 31, 2024
+March 31, 2023
+I
+Revenue from Operations
+53
+ 519,955 
+ 532,902 
+II
+Other Income
+30
+ 9,169 
+ 9,650 
+III
+Total Income (I +II)
+ 529,124 
+ 542,552 
+IV
+EXPENSES
+Employee Benefit Expense
+31
+ 291,283 
+ 276,918 
+Subcontracting Expenses
+ 66,889 
+ 80,002 
+Finance Costs
+32
+ 3,922 
+ 3,256 
+Depreciation and Amortisation Expense
+33
+ 18,171 
+ 19,567 
+Other Expenses
+34
+ 112,138 
+ 95,694 
+Impairment of Goodwill and Non Current Assets
+49
+ 4,582 
+ 2,370 
+Total Expenses
+ 496,985 
+ 477,807 
+V
+Share in Profit / (Loss) of Associates / Joint Venture
+ 105 
+ (290)
+VI
+Profit before Tax (III-IV+V)
+ 32,244 
+ 64,455 
+VII
+Less: Tax Expense
+Current Tax
+ 10,480 
+ 19,514 
+Deferred Tax
+ (2,204)
+ (3,629)
+Total Tax Expense
+ 8,276 
+ 15,885 
+VIII
+Profit after tax (VI-VII)
+ 23,968 
+ 48,570 
+Profit for the year attributable to:
+ 23,968 
+ 48,570 
+Owners of the Company
+ 23,578 
+ 48,313 
+Non Controlling Interests
+ 390 
+ 257 
+IX
+Other Comprehensive Income
+A
+I. 	
+Items that will not be reclassified to Profit or Loss
+(a) 	 Remeasurements of the Defined Benefit Liabilities - gain/(loss)
+ (269)
+ 192 
+(b) 	 Equity Instruments through Other Comprehensive Income - gain/(loss)
+ (248)
+ (188)
+II. 	 Income Tax relating to items that will not be reclassified to Profit or Loss
+ 65 
+ (15)
+B
+I. 	
+Items that will be subsequently reclassified to Profit or Loss
+(a) 	 Exchange differences in translating the Financial Statements of Foreign 
+Operations - gain/(loss) (net)
+ 1,751 
+ 5,419 
+(b) 	 Effective portion of gains /(loss)on Designated Portion of Hedging 
+Instruments in a Cash Flow Hedge (net)
+ 422 
+ (3,146)
+II. 	 Income Tax relating to items that will be reclassified to Profit or Loss
+ (152)
+ 886 
+Total Other Comprehensive Income (A+B)
+ 1,569 
+ 3,148 
+Other Comprehensive Income attributable to:
+Owners of the Company
+ 1,546 
+ 3,063 
+Non Controlling Interests
+ 23 
+ 85 
+X
+Total Comprehensive Income (VIII+IX)
+ 25,537 
+ 51,718 
+Total Comprehensive Income for the year attributable to:
+ 25,537 
+ 51,718 
+Owners of the Company
+ 25,124 
+ 51,376 
+Non Controlling Interests
+ 413 
+ 342 
+Earnings per Equity Share (Face Value ` 5) in `
+59
+Basic
+ 26.66 
+ 54.76 
+Diluted
+ 26.58 
+ 54.54 
+See accompanying notes forming part of the Consolidated Financial 
+Statements
+1 to 62
+
+======================================================================
+('Tech_Mahindra', 'FY2026', 555)
+======================================================================
+553
+Statutory Reports 
+Integrated Reporting
+Strategy Review
+Corporate Overview
+Financial Statements
+426-665
+Consolidated Statement of Profit and Loss
+For the year ended March 31, 2026
+` in Million except Earnings per share
+Note 
+No.
+For the year ended
+March 31, 2026
+March 31, 2025
+I
+Revenue from Operations
+50
+ 568,154 
+ 529,883 
+II
+Other Income
+29
+ 319 
+ 8,554 
+III
+Total Income (I +II)
+ 568,473 
+ 538,437 
+IV
+EXPENSES
+Employee Benefit Expense
+30
+ 304,788 
+ 296,238 
+Subcontracting Expense
+ 60,997 
+ 58,377 
+Finance Costs
+31
+ 3,374 
+ 3,217 
+Depreciation and Amortisation Expense
+32
+ 18,816 
+ 18,529 
+Other Expenses
+33
+ 112,028 
+ 105,357 
+Impairment of Goodwill and Non-Current Assets
+47
+ - 
+ 273 
+Total Expenses
+ 500,003 
+ 481,991 
+V
+Share in Profit / (Loss) of Associates / Joint Ventures
+ (15)
+ 86 
+VI
+Profit before Exceptional Item and Tax (III-IV+V)
+ 68,455 
+ 56,532 
+VII
+Exceptional Item
+48C
+ 2,724 
+ - 
+VIII
+Profit before Tax (VI-VII)
+ 65,731 
+ 56,532 
+IX
+Less: Tax Expense
+Current Tax
+ 20,023 
+ 18,996 
+Deferred Tax
+ (2,347)
+ (4,994)
+Total Tax Expense
+ 17,676 
+ 14,002 
+X
+Profit after tax (VIII-IX)
+ 48,055 
+ 42,530 
+Profit/ (Loss) for the year attributable to:
+ 48,055 
+ 42,530 
+Owners of the Company
+ 48,109 
+ 42,515 
+Non Controlling Interests
+ (54)
+ 15 
+XI
+Other Comprehensive Income
+A
+I. 	
+Items that will not be reclassified to Profit or Loss
+	
+Remeasurements of the Defined Benefit Liabilities - Gain/(Loss)
+ 342 
+ (23)
+II. 	
+Income Tax relating to items that will not be reclassified to Profit or 
+Loss
+ (82)
+ 3 
+B
+I. 	
+Items that will be subsequently reclassified to Profit or Loss
+	
+(a) 	
+Exchange differences in translating the Financial Statements of 
+Foreign Operations - Gain/ (Loss) (net)
+ 16,402 
+ 3,399 
+	
+(b)	
+Effective portion of Gain / (Loss) on Designated Portion of 
+Hedging Instruments in a Cash Flow Hedge (net)
+ (3,643)
+ (1,116)
+II. 	
+Income Tax relating to items that will be reclassified to Profit or Loss
+ 917 
+ 198 
+Total Other Comprehensive Income/ (Loss) (A+B)
+ 13,936 
+ 2,461 
+Other Comprehensive Income/ (Loss) for the year attributable to:
+Owners of the Company
+ 13,659 
+ 2,411 
+Non Controlling Interests
+ 277 
+ 50 
+XII
+Total Comprehensive Income (X+XI)
+ 61,991 
+ 44,991 
+Total Comprehensive Income for the year attributable to:
+ 61,991 
+ 44,991 
+Owners of the Company
+ 61,768 
+ 44,926 
+Non Controlling Interests
+ 223 
+ 65 
+Earnings per Equity Share (Face Value ` 5) in ` 
+56
+Basic
+54.28
+48.00
+Diluted
+54.19
+47.91
+See accompanying notes forming part of the Consolidated Financial 
+Statements
+1 to 59
+As per our report of even date attached
+For B S R & Co. LLP	
+For Tech Mahindra Limited
+Chartered Accountants
+Firm Registration No. 101248W/W-100022	
+Anand G. Mahindra	
+Mohit Joshi 	
+Anish Shah
+	
+Chairman	
+Managing Director & CEO 	
+Director
+	
+(DIN:00004695)	
+(DIN:08339247)	
+(DIN:02719429)
+	
+	
+	
+Venkataramanan Vishwanath	
+Puneet Renjhen 	
+Haigreve Khaitan 	
+Mukti Khaire
+Partner	
+Director	
+Director	
+Director
+Membership No. 113156	
+(DIN:09498488)	
+(DIN:00005290)	
+(DIN:08356551)
+	
+	
+	
+	
+Neelam Dhawan 	
+Tarun Bajaj 	
+Shikha Sharma 	
+	
+	
+Director	
+Director	
+Director
+	
+(DIN:00871445) 	
+(DIN:02026219) 	
+(DIN:00043265)
+	
+	
+	
+	
+Penelope Fowler	
+Rohit Anand 	
+Ruchie Khanna
+	
+Director 	
+Chief Financial Officer 	
+Company Secretary
+	
+(DIN:09591815)	
+	
+Membership No.: ACS24922
+Pune	
+Pune	
+	
+Date: April 22, 2026	
+Date: April 22, 2026

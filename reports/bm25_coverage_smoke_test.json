@@ -1,0 +1,285 @@
+{
+  "status": "passed",
+  "query": "risk management principal risks mitigation liquidity",
+  "slices_checked": 25,
+  "slices_with_results": 25,
+  "errors": [],
+  "checks": [
+    {
+      "ticker": "TCS",
+      "financial_year": "FY2022",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TCS_FY2022_annual_report_129_8",
+        "TCS_FY2022_annual_report_121_1",
+        "TCS_FY2022_annual_report_126_6"
+      ]
+    },
+    {
+      "ticker": "TCS",
+      "financial_year": "FY2023",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TCS_FY2023_annual_report_95_2",
+        "TCS_FY2023_annual_report_95_1",
+        "TCS_FY2023_annual_report_333_2"
+      ]
+    },
+    {
+      "ticker": "TCS",
+      "financial_year": "FY2024",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TCS_FY2024_annual_report_79_19",
+        "TCS_FY2024_annual_report_78_18",
+        "TCS_FY2024_annual_report_319_3"
+      ]
+    },
+    {
+      "ticker": "TCS",
+      "financial_year": "FY2025",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TCS_FY2025_annual_report_90_2",
+        "TCS_FY2025_annual_report_90_1",
+        "TCS_FY2025_annual_report_91_4"
+      ]
+    },
+    {
+      "ticker": "TCS",
+      "financial_year": "FY2026",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TCS_FY2026_annual_report_62_1",
+        "TCS_FY2026_annual_report_61_2",
+        "TCS_FY2026_annual_report_61_1"
+      ]
+    },
+    {
+      "ticker": "INFY",
+      "financial_year": "FY2022",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "INFY_FY2022_annual_report_115_2",
+        "INFY_FY2022_annual_report_139_29",
+        "INFY_FY2022_annual_report_138_28"
+      ]
+    },
+    {
+      "ticker": "INFY",
+      "financial_year": "FY2023",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "INFY_FY2023_annual_report_106_2",
+        "INFY_FY2023_annual_report_130_32",
+        "INFY_FY2023_annual_report_129_31"
+      ]
+    },
+    {
+      "ticker": "INFY",
+      "financial_year": "FY2024",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "INFY_FY2024_annual_report_121_38",
+        "INFY_FY2024_annual_report_97_7",
+        "INFY_FY2024_annual_report_120_37"
+      ]
+    },
+    {
+      "ticker": "INFY",
+      "financial_year": "FY2025",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "INFY_FY2025_annual_report_75_12",
+        "INFY_FY2025_annual_report_122_30",
+        "INFY_FY2025_annual_report_100_8"
+      ]
+    },
+    {
+      "ticker": "INFY",
+      "financial_year": "FY2026",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "INFY_FY2026_annual_report_131_30",
+        "INFY_FY2026_annual_report_109_7",
+        "INFY_FY2026_annual_report_241_1"
+      ]
+    },
+    {
+      "ticker": "WIPRO",
+      "financial_year": "FY2022",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "WIPRO_FY2022_annual_report_32_2",
+        "WIPRO_FY2022_annual_report_33_1",
+        "WIPRO_FY2022_annual_report_40_3"
+      ]
+    },
+    {
+      "ticker": "WIPRO",
+      "financial_year": "FY2023",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "WIPRO_FY2023_annual_report_27_1",
+        "WIPRO_FY2023_annual_report_28_2",
+        "WIPRO_FY2023_annual_report_382_18"
+      ]
+    },
+    {
+      "ticker": "WIPRO",
+      "financial_year": "FY2024",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "WIPRO_FY2024_annual_report_83_3",
+        "WIPRO_FY2024_annual_report_82_1",
+        "WIPRO_FY2024_annual_report_97_8"
+      ]
+    },
+    {
+      "ticker": "WIPRO",
+      "financial_year": "FY2025",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "WIPRO_FY2025_annual_report_90_1",
+        "WIPRO_FY2025_annual_report_99_1",
+        "WIPRO_FY2025_annual_report_95_6"
+      ]
+    },
+    {
+      "ticker": "WIPRO",
+      "financial_year": "FY2026",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "WIPRO_FY2026_annual_report_95_31",
+        "WIPRO_FY2026_annual_report_88_20",
+        "WIPRO_FY2026_annual_report_451_1"
+      ]
+    },
+    {
+      "ticker": "HCLT",
+      "financial_year": "FY2022",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "HCLT_FY2022_annual_report_173_17",
+        "HCLT_FY2022_annual_report_220_22",
+        "HCLT_FY2022_annual_report_79_34"
+      ]
+    },
+    {
+      "ticker": "HCLT",
+      "financial_year": "FY2023",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "HCLT_FY2023_annual_report_98_1",
+        "HCLT_FY2023_annual_report_105_9",
+        "HCLT_FY2023_annual_report_98_2"
+      ]
+    },
+    {
+      "ticker": "HCLT",
+      "financial_year": "FY2024",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "HCLT_FY2024_annual_report_93_1",
+        "HCLT_FY2024_annual_report_93_2",
+        "HCLT_FY2024_annual_report_101_10"
+      ]
+    },
+    {
+      "ticker": "HCLT",
+      "financial_year": "FY2025",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "HCLT_FY2025_annual_report_93_1",
+        "HCLT_FY2025_annual_report_92_4",
+        "HCLT_FY2025_annual_report_101_10"
+      ]
+    },
+    {
+      "ticker": "HCLT",
+      "financial_year": "FY2026",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "HCLT_FY2026_annual_report_100_1",
+        "HCLT_FY2026_annual_report_109_11",
+        "HCLT_FY2026_annual_report_99_123"
+      ]
+    },
+    {
+      "ticker": "TECHM",
+      "financial_year": "FY2022",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TECHM_FY2022_annual_report_510_2",
+        "TECHM_FY2022_annual_report_405_1",
+        "TECHM_FY2022_annual_report_75_13"
+      ]
+    },
+    {
+      "ticker": "TECHM",
+      "financial_year": "FY2023",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TECHM_FY2023_annual_report_110_66",
+        "TECHM_FY2023_annual_report_116_74",
+        "TECHM_FY2023_annual_report_108_65"
+      ]
+    },
+    {
+      "ticker": "TECHM",
+      "financial_year": "FY2024",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TECHM_FY2024_annual_report_49_3",
+        "TECHM_FY2024_annual_report_50_4",
+        "TECHM_FY2024_annual_report_56_12"
+      ]
+    },
+    {
+      "ticker": "TECHM",
+      "financial_year": "FY2025",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TECHM_FY2025_annual_report_51_9",
+        "TECHM_FY2025_annual_report_50_8",
+        "TECHM_FY2025_annual_report_59_17"
+      ]
+    },
+    {
+      "ticker": "TECHM",
+      "financial_year": "FY2026",
+      "result_count": 5,
+      "metadata_valid": true,
+      "top_chunk_ids": [
+        "TECHM_FY2026_annual_report_58_10",
+        "TECHM_FY2026_annual_report_57_9",
+        "TECHM_FY2026_annual_report_63_16"
+      ]
+    }
+  ],
+  "qualification": "Smoke test validates filter isolation and provenance only; relevance requires a human-reviewed gold set."
+}

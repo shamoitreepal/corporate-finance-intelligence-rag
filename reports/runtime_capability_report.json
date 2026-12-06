@@ -1,0 +1,52 @@
+{
+  "project_root": ".",
+  "modules": {
+    "numpy": true,
+    "pandas": true,
+    "pyyaml": true,
+    "pymupdf": true,
+    "duckdb": false,
+    "faiss_cpu": false,
+    "sentence_transformers": false,
+    "rank_bm25": false,
+    "google_genai": false,
+    "streamlit": false,
+    "plotly": true,
+    "scikit_learn": true,
+    "pytest": true
+  },
+  "assets": {
+    "chunk_jsonl": true,
+    "chunk_parquet": true,
+    "embedding_matrix": true,
+    "embedding_metadata": true,
+    "faiss_index": true,
+    "bm25_index": true,
+    "source_manifest": true,
+    "financial_fact_review": true,
+    "source_register": true,
+    "standardised_facts_csv": true,
+    "database_file": false
+  },
+  "gemini_key_variable_name": "GEMINI_API_KEY",
+  "gemini_key_present": false,
+  "approved_financial_fact_rows": 0,
+  "verified_source_register_rows": 0,
+  "capabilities": {
+    "document_keyword_retrieval": true,
+    "local_evidence_answering": true,
+    "document_dense_retrieval": false,
+    "duckdb_database_build": false,
+    "document_database_build": false,
+    "financial_database_build": false,
+    "gemini_answer_generation": false,
+    "streamlit_dashboard": false,
+    "automated_tests": true
+  },
+  "notes": [
+    "This diagnostic does not make network calls and never prints API key values.",
+    "BM25 uses the persisted token corpus and does not require NumPy, FAISS, DuckDB or Gemini. Dense retrieval uses NumPy exact search when FAISS is unavailable.",
+    "Local evidence-only answering requires the BM25 assets and YAML configuration but makes no LLM API call.",
+    "Financial facts remain unavailable until reviewed rows are explicitly approved and source-register entries are verified."
+  ]
+}

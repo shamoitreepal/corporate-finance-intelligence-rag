@@ -1,0 +1,20 @@
+CORPORATE FINANCE RAG — DENSE/HYBRID VALIDATION UPDATE
+
+This update adds one consolidated audit script and documentation. Dense and Hybrid retrieval were already implemented; this does not rebuild embeddings or indexes.
+
+1. Extract this ZIP into D:\corp-fin-rag-updated and replace files.
+2. In PowerShell, from D:\corp-fin-rag-updated, run:
+
+   python scripts/audit_dense_hybrid_coverage.py
+
+3. If the script reports sentence_transformers missing, run:
+
+   python -m pip install sentence-transformers
+
+   Then rerun the audit command. The first dense query may download BAAI/bge-small-en-v1.5.
+
+4. The report is saved to reports\dense_hybrid_coverage_smoke_test.json.
+
+No corpus, embedding, BM25, or FAISS rebuild is required. FAISS is optional; the code has a NumPy fallback.
+
+The audit tests execution, company/FY filter isolation and citation metadata, not semantic relevance. Do not change the configured production retrieval mode based on this smoke test alone.

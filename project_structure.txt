@@ -1,0 +1,138 @@
+corporate-finance-intelligence-rag-main/
+├── .env.example
+├── .gitignore
+├── README.md
+├── app/
+│   ├── .gitkeep
+│   ├── app.py
+│   ├── dashboard_data.py
+│   └── pages/
+│       ├── 1_Company_Overview.py
+│       ├── 2_Financial_Health.py
+│       ├── 3_Comparative_Analysis.py
+│       ├── 4_Financial_Research_Assistant.py
+│       └── 5_Anomaly_Investigation.py
+├── configs/
+│   ├── companies.yaml
+│   ├── line_item_map.yaml
+│   ├── model_config.yaml
+│   ├── settings.yaml
+│   └── sources.yaml
+├── data/
+│   ├── interim/
+│   │   ├── .gitkeep
+│   │   ├── manual_overrides_template.csv
+│   │   └── manual_statement_rows_template.csv
+│   ├── processed/
+│   │   └── .gitkeep
+│   └── raw/
+│       └── .gitkeep
+├── database/
+│   ├── .gitkeep
+│   └── schema.sql
+├── docs/
+│   ├── CHANGELOG.md
+│   ├── DECISIONS.md
+│   ├── NEXT_STEPS.md
+│   ├── PROJECT_STATUS.md
+│   ├── architecture.md
+│   ├── data_dictionary.md
+│   ├── data_gaps.md
+│   ├── metric_definitions.md
+│   ├── reproducibility.md
+│   └── source_register.md
+├── evaluation/
+│   ├── .gitkeep
+│   ├── gold/
+│   │   ├── extraction_gold_template.csv
+│   │   ├── qa_gold_template.csv
+│   │   ├── ratio_fixtures.csv
+│   │   └── retrieval_gold_template.csv
+│   ├── load_gold_sets.py
+│   ├── metrics.py
+│   ├── persist_results.py
+│   ├── run_qa_eval.py
+│   └── run_retrieval_eval.py
+├── notebooks/
+│   └── .gitkeep
+├── pytest.ini
+├── reports/
+│   ├── .gitkeep
+│   ├── company_availability_audit.xlsx
+│   ├── income_statement_extraction_review.txt
+│   ├── income_statement_pages.txt
+│   ├── pdf_audit.csv
+│   ├── remaining_statement_pages.txt
+│   └── source_register.csv
+├── requirements.txt
+├── src/
+│   ├── __init__.py
+│   ├── anomaly_detection/
+│   │   ├── __init__.py
+│   │   └── robust_anomaly.py
+│   ├── benchmarking/
+│   │   ├── __init__.py
+│   │   └── peer_benchmark.py
+│   ├── data_collection/
+│   │   ├── __init__.py
+│   │   └── build_manifest.py
+│   ├── extraction/
+│   │   ├── __init__.py
+│   │   ├── add_printed_page_numbers.py
+│   │   ├── audit_reports.py
+│   │   ├── extract_income_statement_pages.py
+│   │   ├── extract_reports.py
+│   │   ├── extract_statement_candidates.py
+│   │   ├── find_income_statement_pages.py
+│   │   ├── inspect_empty_pages.py
+│   │   ├── inspect_missing_income_statements.py
+│   │   ├── inspect_remaining_statements.py
+│   │   └── locate_statement_pages.py
+│   ├── financial_analysis/
+│   │   ├── __init__.py
+│   │   ├── build_database.py
+│   │   ├── ratio_engine.py
+│   │   └── ratio_inputs.py
+│   ├── orchestration/
+│   │   ├── __init__.py
+│   │   ├── answer_orchestrator.py
+│   │   ├── answer_validator.py
+│   │   ├── assemble.py
+│   │   ├── factory.py
+│   │   ├── query_router.py
+│   │   └── tools.py
+│   ├── preprocessing/
+│   │   ├── __init__.py
+│   │   ├── calculate_financial_ratios.py
+│   │   ├── chunk_text.py
+│   │   ├── standardize_statement_rows.py
+│   │   ├── unit_conversion.py
+│   │   └── validate_statements.py
+│   ├── rag/
+│   │   ├── __init__.py
+│   │   ├── bm25_retrieval.py
+│   │   ├── build_bm25_index.py
+│   │   ├── build_chunks.py
+│   │   ├── build_faiss_index.py
+│   │   ├── create_embeddings.py
+│   │   ├── generate_answer.py
+│   │   ├── hybrid_retrieval.py
+│   │   ├── load_chunks_to_database.py
+│   │   ├── rerank.py
+│   │   ├── retrieve.py
+│   │   └── section_chunking.py
+│   └── utils/
+│       ├── __init__.py
+│       ├── config.py
+│       ├── logging_setup.py
+│       └── paths.py
+└── tests/
+    ├── .gitkeep
+    ├── test_chunking_and_evaluation.py
+    ├── test_config.py
+    ├── test_financial_modules.py
+    ├── test_logging_setup.py
+    ├── test_orchestration_hardening.py
+    ├── test_paths.py
+    ├── test_pdf_and_chunk_pipeline.py
+    └── test_statement_standardisation.py

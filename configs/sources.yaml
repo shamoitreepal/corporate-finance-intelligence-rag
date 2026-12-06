@@ -1,0 +1,37 @@
+# Official source-index pages located during Phase 1 web review (2026-12-04).
+# These are archive/index URLs, not verified direct PDF URLs for every report.
+# Local PDF SHA-256, download date, statement pages, units and reporting basis
+# must still be recorded from the exact files restored to data/raw.
+companies:
+  TCS:
+    legal_name: Tata Consultancy Services Limited
+    nse_symbol: TCS
+    investor_relations_archive: https://www.tcs.com/investor-relations
+    exchange_archive: https://www.nseindia.com/get-quote/equity/TCS/Tata-Consultancy-Services-Ltd
+    archive_years_visible: [FY2022, FY2023, FY2024, FY2025, FY2026]
+    archive_status: official_ir_and_nse_archive_index_found
+  INFY:
+    legal_name: Infosys Limited
+    nse_symbol: INFY
+    investor_relations_archive: https://www.infosys.com/investors/reports-filings/annual-report/annual-reports.html
+    archive_years_visible: [FY2022, FY2023, FY2024, FY2025, FY2026]
+    archive_status: official_archive_index_found
+  WIPRO:
+    legal_name: Wipro Limited
+    nse_symbol: WIPRO
+    investor_relations_archive: https://www.wipro.com/investors/annual-reports/
+    archive_years_visible: [FY2022, FY2023, FY2024, FY2025, FY2026]
+    archive_status: official_archive_index_found
+  HCLT:
+    legal_name: HCL Technologies Limited
+    nse_symbol: HCLTECH
+    investor_relations_archive: https://www.hcltech.com/investor-relations/annual-report
+    exchange_archive: https://www.nseindia.com/companies-listing/corporate-filings-annual-reports?symbol=HCLTECH
+    archive_years_visible: [FY2022, FY2023, FY2024, FY2025, FY2026]
+    archive_status: official_ir_and_nse_archive_index_found
+  TECHM:
+    legal_name: Tech Mahindra Limited
+    nse_symbol: TECHM
+    investor_relations_archive: https://www.techmahindra.com/investors/annual-reports-filings/
+    archive_years_visible: [FY2024, FY2025, FY2026]
+    archive_status: official_archive_index_and_exchange_filings_found; FY2022-FY2023 exact report link pending local/source review

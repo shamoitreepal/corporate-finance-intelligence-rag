@@ -1,0 +1,65 @@
+{
+  "repo_root": ".",
+  "errors": [],
+  "warnings": [
+    "FAISS runtime unavailable: binary index could not be opened in this environment.",
+    "DuckDB runtime unavailable: Parquet content could not be opened in this environment.",
+    "No financial facts are approved for database loading; numerical analytics remain unavailable.",
+    "Direct PDF URLs are incomplete; source provenance gate remains open."
+  ],
+  "checks": {
+    "pdf_manifest": {
+      "manifest_rows": 25,
+      "pdfs_verified": 25,
+      "total_pages_rechecked": 11016,
+      "readable_pages_rechecked": 10997,
+      "errors": []
+    },
+    "text_and_chunks": {
+      "extracted_page_rows": 11016,
+      "chunk_rows": 5376,
+      "unique_chunk_ids": 5376,
+      "company_year_coverage": 25,
+      "section_counts": {
+        "management_discussion": 866,
+        "risk_management": 1974,
+        "board_report": 1147,
+        "liquidity_capex": 1020,
+        "outlook": 369
+      },
+      "issues": []
+    },
+    "embeddings": {
+      "shape": [
+        5376,
+        384
+      ],
+      "dtype": "float32",
+      "embedding_model": "BAAI/bge-small-en-v1.5",
+      "issues": []
+    },
+    "bm25": {
+      "rows": 5376,
+      "issues": []
+    },
+    "faiss": {
+      "file_exists": true,
+      "runtime_check": "skipped"
+    },
+    "chunk_parquet": {
+      "file_exists": true,
+      "runtime_check": "skipped"
+    },
+    "source_provenance": {
+      "reports": 25,
+      "direct_pdf_urls_present": 0,
+      "download_dates_present": 0
+    },
+    "financial_fact_review": {
+      "candidate_rows": 365,
+      "approved_rows": 0,
+      "verified_rows": 0
+    }
+  },
+  "status": "passed_with_warnings"
+}

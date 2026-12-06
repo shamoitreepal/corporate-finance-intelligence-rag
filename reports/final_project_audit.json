@@ -1,0 +1,197 @@
+{
+  "generated_at_utc": "2026-12-05T15:57:37.764822+00:00",
+  "project_root": "D:\\corp-fin-rag-updated",
+  "checks": {
+    "annual_report_pdf_count_25": true,
+    "manifest_record_count_25": true,
+    "all_pdf_hashes_match_manifest": true,
+    "all_pdfs_have_manifest_rows": true,
+    "chunks_present": true,
+    "embedding_rows_match_chunks": true,
+    "embedding_metadata_matches_chunks": true,
+    "faiss_index_present": true,
+    "bm25_index_present": true,
+    "financial_facts_not_auto_approved": true,
+    "gemini_model_configured": true
+  },
+  "summary": {
+    "annual_report_pdfs": 25,
+    "manifest_rows": 25,
+    "manifest_hashes_matching": 25,
+    "extracted_page_records": 11016,
+    "chunk_records": 5376,
+    "embedding_shape": [
+      5376,
+      384
+    ],
+    "embedding_metadata_records": 5376,
+    "missing_index_files": [],
+    "financial_fact_review_rows": 365,
+    "approved_financial_facts": 0,
+    "source_register_direct_urls_present": 0,
+    "source_register_download_dates_present": 0,
+    "gemini_model": "gemini-3.8-flash",
+    "gemini_api_key_available_without_exposing_value": true
+  },
+  "release_ready": false,
+  "release_blockers": [
+    "Exact direct official PDF URLs are incomplete in reports/source_register.csv.",
+    "Download dates are incomplete in reports/source_register.csv.",
+    "No financial facts have been reviewer-approved for DuckDB loading.",
+    "A populated DuckDB financial database is not present."
+  ],
+  "financial_data_gate": "BLOCKED: no reviewed facts are approved for database loading.",
+  "source_provenance_gate": "INCOMPLETE: exact direct PDF URLs and/or download dates are missing.",
+  "pdf_checks": [
+    {
+      "relative_path": "HCLTech/HCLTech_FY2022.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 7895517
+    },
+    {
+      "relative_path": "HCLTech/HCLTech_FY2023.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 12590654
+    },
+    {
+      "relative_path": "HCLTech/HCLTech_FY2024.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 32416421
+    },
+    {
+      "relative_path": "HCLTech/HCLTech_FY2025.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 18399935
+    },
+    {
+      "relative_path": "HCLTech/HCLTech_FY2026.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 15912807
+    },
+    {
+      "relative_path": "Infosys/Infosys_FY2022.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 12311347
+    },
+    {
+      "relative_path": "Infosys/Infosys_FY2023.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 13133646
+    },
+    {
+      "relative_path": "Infosys/Infosys_FY2024.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 11304000
+    },
+    {
+      "relative_path": "Infosys/Infosys_FY2025.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 7010611
+    },
+    {
+      "relative_path": "Infosys/Infosys_FY2026.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 8933457
+    },
+    {
+      "relative_path": "TCS/TCS_FY2022.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 9686807
+    },
+    {
+      "relative_path": "TCS/TCS_FY2023.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 10812472
+    },
+    {
+      "relative_path": "TCS/TCS_FY2024.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 16745229
+    },
+    {
+      "relative_path": "TCS/TCS_FY2025.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 23905717
+    },
+    {
+      "relative_path": "TCS/TCS_FY2026.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 22126348
+    },
+    {
+      "relative_path": "Tech_Mahindra/TechMahindra_FY2022.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 14236866
+    },
+    {
+      "relative_path": "Tech_Mahindra/TechMahindra_FY2023.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 11828567
+    },
+    {
+      "relative_path": "Tech_Mahindra/TechMahindra_FY2024.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 14912817
+    },
+    {
+      "relative_path": "Tech_Mahindra/TechMahindra_FY2025.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 15215790
+    },
+    {
+      "relative_path": "Tech_Mahindra/TechMahindra_FY2026.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 14652613
+    },
+    {
+      "relative_path": "Wipro/Wipro_FY2022.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 10115467
+    },
+    {
+      "relative_path": "Wipro/Wipro_FY2023.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 10100955
+    },
+    {
+      "relative_path": "Wipro/Wipro_FY2024.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 12080740
+    },
+    {
+      "relative_path": "Wipro/Wipro_FY2025.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 17826210
+    },
+    {
+      "relative_path": "Wipro/Wipro_FY2026.pdf",
+      "manifest_row_found": true,
+      "sha256_matches_manifest": true,
+      "bytes": 16836119
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+Document-RAG release verification
+Date: 2026-12-05
+
+Test command: python -m pytest -q
+Result: 112 passed in 0.30s
+Environment: release authoring environment (not the user's Windows machine)
+
+Python compilation:
+- src: passed
+- scripts: passed
+- app: passed
+- evaluation: passed
+- tests: passed
+
+Financial-data boundary:
+- 365 candidate financial facts in review queue.
+- 0 facts approved for database loading.
+- Financial database/ratios/peer comparisons/anomaly outputs are not claimed as validated.
+- Financial-analysis extension is explicitly deferred pending source-page review and provenance completion.
+
+Document-RAG evidence recorded in project audit:
+- 25 annual-report PDFs with matching manifest hashes.
+- 11,016 extracted page records.
+- 5,376 narrative chunks.
+- 5,376 x 384 embedding matrix in generated asset audit.
+- FAISS and BM25 indexes present.
+- 50 dense/hybrid company-year coverage executions (not a human relevance benchmark).
+- One previously successful live Gemini smoke test (not a comprehensive answer-quality benchmark).

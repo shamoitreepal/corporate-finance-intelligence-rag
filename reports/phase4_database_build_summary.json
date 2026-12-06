@@ -1,0 +1,15 @@
+{
+  "database": "D:\\corp-fin-rag-updated\\database\\finance.duckdb",
+  "database_mode": "candidate_staging_only",
+  "companies": 5,
+  "financial_years": 6,
+  "documents": 25,
+  "line_items": 38,
+  "candidate_facts": 1825,
+  "validation_checks": 52,
+  "missing_item_candidates": 67,
+  "restatement_candidates": 15,
+  "approved_financial_facts": 0,
+  "published_ratios": 0,
+  "note": "All Phase 2 facts remain unreviewed. Candidate facts and checks are stored in staging tables; published financial facts and ratios remain empty."
+}

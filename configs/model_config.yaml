@@ -1,0 +1,64 @@
+
+# Model, retrieval and LLM settings (D-016, D-018, D-019).
+# Model choices are decided by measured retrieval quality, not reputation.
+# API keys are read from environment variables, never stored here.
+
+embedding:
+  library: sentence-transformers
+  model_name: BAAI/bge-small-en-v1.5
+  query_instruction: "Represent this sentence for searching relevant passages:"
+  candidates:
+    - BAAI/bge-small-en-v1.5
+    - sentence-transformers/all-MiniLM-L6-v2
+  normalize: true
+  batch_size: 32
+  device: cpu
+
+chunking:
+  min_tokens: 300
+  max_tokens: 500
+  overlap_tokens: 50
+  respect_section_boundaries: true
+  id_pattern: "{ticker}_{fy}_{doctype}_{page_start}_{n}"
+
+index:
+  faiss_type: flat_inner_product
+  faiss_file: data/processed/indexes/faiss.index
+  chunks_file: data/processed/indexes/chunks.parquet
+  chunks_jsonl_file: data/processed/chunks.jsonl
+  embeddings_file: data/processed/indexes/embeddings.npy
+  metadata_file: data/processed/indexes/embedding_metadata.jsonl
+  bm25_file: data/processed/indexes/bm25.pkl
+
+retrieval:
+  # Keep dense as the production baseline until the manual gold set shows
+  # that hybrid fusion improves retrieval quality.
+  mode: dense
+  dense_top_n: 30
+  bm25_top_n: 30
+  fusion: reciprocal_rank_fusion
+  rrf_k: 60
+  dense_weight: 1.0
+  bm25_weight: 1.0
+  apply_metadata_filters_first: true
+
+rerank:
+  enabled: false
+  model_name: cross-encoder/ms-marco-MiniLM-L-6-v2
+  top_n_in: 30
+  top_k_out: 5
+
+abstention:
+  min_rerank_score: null
+  max_validation_retries: 2
+
+llm:
+  provider: gemini
+  api_key_env: GEMINI_API_KEY
+  model_name: gemini-3.8-flash
+  temperature: 0.0
+  max_output_tokens: 2048
+  max_calls_per_day: 20
+  cache_enabled: true
+  cache_dir: data/processed/cache/gemini
+  prompts_dir: configs/prompts

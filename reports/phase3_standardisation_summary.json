@@ -1,0 +1,17 @@
+{
+  "candidate_rows": 1825,
+  "primary_rows": 923,
+  "comparative_rows": 902,
+  "low_risk_candidates": 480,
+  "review_required": 1345,
+  "all_rows_unreviewed": true,
+  "approved_rows": 0,
+  "identity_checks": 52,
+  "identity_check_statuses": {
+    "pass": 15,
+    "inconclusive": 37
+  },
+  "restatement_or_parse_risk_candidates": 15,
+  "missing_fact_candidates": 67,
+  "database_publishable_rows": 0
+}

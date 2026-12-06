@@ -1,0 +1,54 @@
+# ---- Secrets and environment ----
+.env
+.env.*
+!.env.example
+
+# ---- Data: keep directories (.gitkeep), ignore contents ----
+# Raw source PDFs are never committed (copyright, size); manifests and URLs are.
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# ---- Database and indexes (rebuildable) ----
+database/*.duckdb
+database/*.duckdb.wal
+database/*.db
+*.faiss
+*.index
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# ---- Logs (path set in configs/settings.yaml) ----
+logs/
+*.log
+
+# ---- Tooling caches ----
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.streamlit/secrets.toml
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- Generated outputs (regenerate; commit only curated reports deliberately) ----
+reports/*.tmp
+evaluation/results/*.tmp
+
+# ---- Project archives ----
+*.zip

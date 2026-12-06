@@ -1,0 +1,53 @@
+﻿company,financial_year,statement_type,check_name,check_status,detail
+HCLT,FY2022,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+HCLT,FY2022,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+HCLT,FY2023,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+HCLT,FY2023,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+HCLT,FY2025,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+HCLT,FY2025,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+HCLT,FY2026,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+HCLT,FY2026,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+INFY,FY2022,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+INFY,FY2022,cash_flow,cash_flow_net_change_identity,inconclusive,One or more relevant rows have unit or extraction flags.
+INFY,FY2022,income_statement,total_income_equals_revenue_plus_other_income,pass,Difference INR crore candidate: 0.0
+INFY,FY2023,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+INFY,FY2023,income_statement,total_income_equals_revenue_plus_other_income,pass,Difference INR crore candidate: 0.0
+INFY,FY2024,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+INFY,FY2024,income_statement,total_income_equals_revenue_plus_other_income,pass,Difference INR crore candidate: 0.0
+INFY,FY2025,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+INFY,FY2025,income_statement,total_income_equals_revenue_plus_other_income,pass,Difference INR crore candidate: 0.0
+INFY,FY2026,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+INFY,FY2026,income_statement,total_income_equals_revenue_plus_other_income,pass,Difference INR crore candidate: 0.0
+TCS,FY2022,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+TCS,FY2022,cash_flow,cash_flow_net_change_identity,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2022,cash_flow,cash_opening_plus_change_equals_closing,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2022,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2023,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2023,cash_flow,cash_flow_net_change_identity,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2023,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2024,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+TCS,FY2024,cash_flow,cash_flow_net_change_identity,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2024,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2025,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0.0
+TCS,FY2025,cash_flow,cash_flow_net_change_identity,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2025,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2026,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+TCS,FY2026,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2022,cash_flow,cash_flow_net_change_identity,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2022,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2023,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2024,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2025,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2026,cash_flow,cash_flow_net_change_identity,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2026,cash_flow,cash_opening_plus_change_equals_closing,inconclusive,One or more relevant rows have unit or extraction flags.
+TECHM,FY2026,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2022,balance_sheet,assets_equals_equity_and_liabilities,pass,Difference INR crore candidate: 0E-11
+WIPRO,FY2022,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2023,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2023,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2024,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2024,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2025,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2025,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2026,balance_sheet,assets_equals_equity_and_liabilities,inconclusive,One or more relevant rows have unit or extraction flags.
+WIPRO,FY2026,income_statement,total_income_equals_revenue_plus_other_income,inconclusive,One or more relevant rows have unit or extraction flags.

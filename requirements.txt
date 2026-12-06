@@ -1,0 +1,36 @@
+# Approved stack only (docs/architecture.md section 5, docs/DECISIONS.md D-023).
+# Floors are the versions current on PyPI at 2026-12-04; upper bounds stop silent major-version jumps.
+# After the first successful local install, freeze exact versions into requirements.lock.
+
+# Data and configuration
+pandas>=3.1,<4
+numpy>=2.5,<3
+pyyaml>=6.0,<7
+
+# Database
+duckdb>=2.0,<3
+
+# PDF processing
+pymupdf>=2.2,<3
+# Optional table-extraction fallback (D-007). Needs system dependencies; install only if PyMuPDF fails on specific pages.
+# camelot-py>=2.2,<3
+
+# Retrieval
+# transformers is used directly for the selected embedding model tokenizer.
+transformers>=4.50,<6
+sentence-transformers>=6.3,<7
+faiss-cpu>=1.16,<2
+rank-bm25>=0.2.2,<0.3
+
+# Anomaly detection
+scikit-learn>=1.9,<2
+
+# LLM (Gemini)
+google-genai>=3.7,<4
+
+# Dashboard
+streamlit>=1.68,<2
+plotly>=7.2,<8
+
+# Testing
+pytest>=9.2,<10

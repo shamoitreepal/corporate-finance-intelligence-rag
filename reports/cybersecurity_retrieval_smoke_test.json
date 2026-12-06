@@ -1,0 +1,51 @@
+{
+  "query": "What cybersecurity risks does Infosys discuss in FY2025?",
+  "filters": {
+    "company": "INFY",
+    "financial_year": "FY2025"
+  },
+  "retrieval_mode": "BM25 with cybersecurity evidence focus",
+  "top_k": 5,
+  "results": [
+    {
+      "rank": 1,
+      "page_number": 125,
+      "chunk_id": "INFY_FY2025_annual_report_125_34",
+      "score": 9.792409,
+      "has_cyber_marker": true
+    },
+    {
+      "rank": 2,
+      "page_number": 100,
+      "chunk_id": "INFY_FY2025_annual_report_100_8",
+      "score": 9.541447,
+      "has_cyber_marker": true
+    },
+    {
+      "rank": 3,
+      "page_number": 126,
+      "chunk_id": "INFY_FY2025_annual_report_126_36",
+      "score": 8.002636,
+      "has_cyber_marker": true
+    },
+    {
+      "rank": 4,
+      "page_number": 124,
+      "chunk_id": "INFY_FY2025_annual_report_124_33",
+      "score": 7.481972,
+      "has_cyber_marker": true
+    },
+    {
+      "rank": 5,
+      "page_number": 101,
+      "chunk_id": "INFY_FY2025_annual_report_101_9",
+      "score": 7.220298,
+      "has_cyber_marker": true
+    }
+  ],
+  "removed_from_previous_export": [
+    "INFY_FY2025_annual_report_90_6",
+    "INFY_FY2025_annual_report_84_2"
+  ],
+  "note": "The two previously exported passages without substantive cybersecurity detail are excluded. This is a focused lexical smoke test, not a human-judged semantic benchmark."
+}

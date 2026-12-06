@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "question": "What cybersecurity risks does Infosys discuss in FY2025?",
+  "retrieval_mode": "bm25",
+  "answer_mode": "local",
+  "route": "DOCUMENT",
+  "abstained": false,
+  "validation": {
+    "valid": true,
+    "unmatched_numbers": [],
+    "invalid_citations": [],
+    "numbers_checked": 0,
+    "citations_checked": 5,
+    "citation_required_missing": false
+  },
+  "citations": [
+    {
+      "chunk_id": "INFY_FY2025_annual_report_100_8",
+      "company": "INFY",
+      "financial_year": "FY2025",
+      "section": "risk_management",
+      "pdf_page": 100,
+      "source_file": "Infosys_FY2025.pdf",
+      "passage_excerpt": "11, 2024 october 10, 2024 january 14, 2025 d. sundaram 4 4 100 michael gibbs 4 4 100 bobby parikh 4 4 100 chitra nayak 4 4 100 govind iyer 4 4 100 helene auriol potier 4 4 100 nitin paranjpe 4 4 100 % attendance 100 100 100 100 present attended through video call risk management committee report for the year ended march 31, 2025 key highlights of the activities of the committee during the year frequency reviewed the risks arising due to evolving macro ‐ economic and geopolitical scenarios in the markets we operate in p p reviewed risks, opportunities and mitigation actions to reputation, competitive landscape, gen ai, currency movements, global capability centers and regulatory environment a reviewed and reassessed the adequacy of the committee ’ s charter and recommended any proposed changes to the board for approval reviewed service delivery risks and mitigations in critical client engagements p reviewed client credit risk q reviewed the risks to the achievement of esg goals a reviewed the cybersecurity - related risks, mitigations and oversight of the cybersecurity risk sub ‐ committee q p reviewed the company ’ s information security and data privacy policies, incident policy, "
+    },
+    {
+      "chunk_id": "INFY_FY2025_annual_report_126_36",
+      "company": "INFY",
+      "financial_year": "FY2025",
+      "section": "risk_management",
+      "pdf_page": 126,
+      "source_file": "Infosys_FY2025.pdf",
+      "passage_excerpt": "governance and public disclosure requirements add uncertainty to our compliance policies. • impacted capitals : financial, human, intellectual, social & relationship and natural • dedicated in - house compliance team working together with external partners to monitor changes to the regulatory landscape • comprehensive compliance framework, policies, controls and programs to identify changes to regulatory landscape, assess their impact and implement appropriate actions • regular connect with regulatory authorities and compliance experts to identify and assess changes to the regulatory landscape • contract awareness programs and trainings for employees and vendors • periodic compliance certification with clear accountability and responsibility defined • comprehensive monitoring, reporting and governance including board oversight cybersecurity risk management the enterprise information security council ( isc ), has been established, which is responsible for governing and overseeing the information security management system ( isms ) at infosys. isc focuses on establishing, directing, monitoring, and executing the information security program with representation from various department"
+    },
+    {
+      "chunk_id": "INFY_FY2025_annual_report_90_6",
+      "company": "INFY",
+      "financial_year": "FY2025",
+      "section": "risk_management",
+      "pdf_page": 90,
+      "source_file": "Infosys_FY2025.pdf",
+      "passage_excerpt": "of internal controls and processes intended to safeguard the company ’ s assets, effective and efficient use of the company ’ s resources and, timely and accurate recording of all transactions 1. the accuracy, integrity and transparency of the company ’ s financial statements with adequate and timely disclosures ; 2. compliance with legal and regulatory requirements ; 3. the company ’ s independent auditors ’ professional qualifications and independence ; 4. the performance of the company ’ s independent auditors and internal auditors ; and 5. acquisitions and investments made by the company. meeting the independent auditor at the end of each quarter and financial year to discuss key observations relating to the financial statements for the relevant period providing an independent channel of communication for the chief compliance officer, the internal auditor and the independent auditor audit committee charter ( “ the charter ” ) in india, we are listed on the bse limited ( bse ) and the national stock exchange of india limited ( nse ). we are also listed on new york stock exchange ( nyse ) in the us. in india, regulation 18 of the listing regulations and in the us, the blue ribbon"
+    },
+    {
+      "chunk_id": "INFY_FY2025_annual_report_125_34",
+      "company": "INFY",
+      "financial_year": "FY2025",
+      "section": "risk_management",
+      "pdf_page": 125,
+      "source_file": "Infosys_FY2025.pdf",
+      "passage_excerpt": "##rity strategy, framework, processes, policies and controls to enhance cyber resilience • multi - layered governance process with executive and board oversight to review the cybersecurity risks and our preparedness to mitigate and respond to such risks • continued investment in technologies to address risks posed by evolving cyber threat landscape • close collaboration with cyber intelligence and forensic consultants to identify and prepare for emerging cybersecurity threats, periodic table - top exercises and maintain the cybersecurity crisis plan up to date • regular cybersecurity awareness programs and trainings with strong consequence management process • trainings and workshops for employees on security by design • strong encryption, data backup and recovery mechanism to ensure business continuity during any crisis • the cyber risk assessment framework aligned to iso 31000, iso 27001, and iso 27005 • opportunity – cybersecurity services to the customer data protection and privacy • failure to protect personal and sensitive information of our stakeholders in accordance with applicable laws may impact our operations or result in significant regulatory penalties. • impacted capi"
+    },
+    {
+      "chunk_id": "INFY_FY2025_annual_report_84_2",
+      "company": "INFY",
+      "financial_year": "FY2025",
+      "section": "risk_management",
+      "pdf_page": 84,
+      "source_file": "Infosys_FY2025.pdf",
+      "passage_excerpt": "act, 2013 and the rules thereunder mandate that the independent directors of the company shall hold at least one meeting in a financial year, without the attendance of non - independent directors and members of the management. even before the companies act, 2013 came into effect, our board ’ s process mandated periodic meetings attended exclusively by the independent directors. the board meets at least once a quarter to review the quarterly results and other items on the agenda. additional meetings are held when necessary. independent directors are expected to attend at least four quarterly board meetings and the annual general meeting ( agm ). however, with the board being represented by independent directors from various parts of the world, it may not be possible for all of them to be physically present at all meetings. hence, we provide video / teleconferencing facilities to enable their participation. during the year, the independent directors met four times without the presence of executive directors and management. at such meetings, the independent directors discuss, among other matters, the performance of the company and risks faced by it, the flow of information to the boar"
+    }
+  ],
+  "qualification": "This proves that BM25 retrieved source-linked passages and deterministic citation validation passed. It does not prove semantic answer quality or generate a narrative summary."
+}

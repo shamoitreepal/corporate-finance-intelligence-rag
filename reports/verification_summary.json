@@ -1,0 +1,11 @@
+{
+  "candidate_facts": 1825,
+  "approved_facts": 0,
+  "fact_review_candidates": 1825,
+  "accounting_checks": 52,
+  "accounting_checks_passed": 15,
+  "missing_fact_records": 67,
+  "restatement_candidates": 15,
+  "exception_queue_rows": 1944,
+  "database_publication_authorised": false
+}
